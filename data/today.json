@@ -1,277 +1,152 @@
 [
   {
     "id": 1,
-    "question": "What national legislative process is currently a major point of debate among political parties, as highlighted in the news?",
-    "options": [
-      "Economic reforms",
-      "Judicial appointments",
-      "Delimitation exercise",
-      "Electoral roll revision"
-    ],
-    "correctAnswer": "Delimitation exercise"
+    "question": "What is the primary objective of the Delimitation Bill being discussed in the Indian Parliament?",
+    "options": ["To increase the number of Rajya Sabha seats", "To redraw the boundaries of parliamentary constituencies for Lok Sabha", "To establish new state assemblies", "To merge existing districts"],
+    "correctAnswer": "To redraw the boundaries of parliamentary constituencies for Lok Sabha"
   },
   {
     "id": 2,
-    "question": "The term 'gerrymandering', currently discussed in relation to delimitation, refers to what?",
-    "options": [
-      "Fair distribution of constituencies",
-      "Manipulation of electoral boundaries for political advantage",
-      "Census data collection",
-      "Voter registration process"
-    ],
-    "correctAnswer": "Manipulation of electoral boundaries for political advantage"
+    "question": "Which political alliance called a special session of the Indian Parliament to discuss crucial matters including the Delimitation Bill?",
+    "options": ["UPA", "NDA", "Third Front", "INDIA Bloc"],
+    "correctAnswer": "NDA"
   },
   {
     "id": 3,
-    "question": "What significant reservation is proposed to be implemented in the Lok Sabha and state assemblies after the delimitation exercise?",
-    "options": [
-      "Reservation for farmers",
-      "Reservation for women",
-      "Reservation for youth",
-      "Reservation for ex-servicemen"
-    ],
-    "correctAnswer": "Reservation for women"
+    "question": "How could the Delimitation Bill, if passed, potentially impact the number of Lok Sabha seats allocated to various states across India, including states like Telangana and Andhra Pradesh?",
+    "options": ["It would decrease seats for all states", "It could lead to reallocation and potentially new seats for some regions", "It only affects northern states", "It has no impact on seat allocation"],
+    "correctAnswer": "It could lead to reallocation and potentially new seats for some regions"
   },
   {
     "id": 4,
-    "question": "What exact percentage of seats for women is proposed in the Lok Sabha and state assemblies under the new proposal?",
-    "options": [
-      "25%",
-      "33%",
-      "50%",
-      "40%"
-    ],
-    "correctAnswer": "33%"
+    "question": "What concern did Mamata Banerjee raise regarding the Delimitation Bill in the context of Indian legislation?",
+    "options": ["Its financial implications", "Its linkage to women's reservation", "Its impact on state borders", "Its effect on judicial appointments"],
+    "correctAnswer": "Its linkage to women's reservation"
   },
   {
     "id": 5,
-    "question": "The proposed women's reservation is directly linked to which future electoral event for its implementation?",
-    "options": [
-      "The 2024 General Elections",
-      "The 2029 General Elections",
-      "The next Presidential elections",
-      "Completion of major infrastructure projects"
-    ],
-    "correctAnswer": "The 2029 General Elections"
+    "question": "The Delimitation Bill was described as a test for whose unity within the Indian political landscape?",
+    "options": ["Ruling party coalition", "Opposition parties", "State governments", "Union territories"],
+    "correctAnswer": "Opposition parties"
   },
   {
     "id": 6,
-    "question": "The revised Delimitation Bill proposes to use data from which Census year for determining parliamentary seats?",
-    "options": [
-      "1961",
-      "1971",
-      "1981",
-      "2011"
-    ],
-    "correctAnswer": "1971"
+    "question": "Which two parties, mentioned in the news, showed significant support for the Delimitation Bill, potentially impacting opposition unity in India?",
+    "options": ["Congress and BJP", "NCP and DMK", "Aam Aadmi Party and TMC", "BSP and SP"],
+    "correctAnswer": "NCP and DMK"
   },
   {
     "id": 7,
-    "question": "What is a key concern raised by opposition parties regarding the use of outdated census data for the proposed delimitation?",
-    "options": [
-      "It will increase administrative burden",
-      "It may distort current demographic representation",
-      "It promotes regional imbalances",
-      "It will delay election processes"
-    ],
-    "correctAnswer": "It may distort current demographic representation"
+    "question": "In the context of the Delimitation Bill debates, which leader was mentioned as a vocal advocate for preserving democracy in India?",
+    "options": ["Rahul Gandhi", "Mallikarjun Kharge", "Sharad Pawar", "M.K. Stalin"],
+    "correctAnswer": "Rahul Gandhi"
   },
   {
     "id": 8,
-    "question": "PM Modi cited a promise made to which group while advocating for the delimitation Bill that includes women's reservation?",
-    "options": [
-      "Farmers",
-      "Youth",
-      "Nari Shakti",
-      "Industrialists"
-    ],
-    "correctAnswer": "Nari Shakti"
+    "question": "The growing discord within the opposition regarding the Delimitation Bill in India may lead to what, as per the news?",
+    "options": ["Strengthened alliances", "Impending legislative setbacks", "New leadership", "Increased public support"],
+    "correctAnswer": "Impending legislative setbacks"
   },
   {
     "id": 9,
-    "question": "One of the demands by the INDIA bloc concerning the delimitation debate was related to what aspect of Lok Sabha seats?",
-    "options": [
-      "An increase in total seats",
-      "No change in current LS strength",
-      "Equal distribution among all states",
-      "Abolition of nominated seats"
-    ],
-    "correctAnswer": "No change in current LS strength"
+    "question": "Following the backing of the Delimitation Bill, what was highlighted as a potential consequence for some legislators in India, including DMK MPs?",
+    "options": ["Appointment to cabinet posts", "Getting new seats in Lok Sabha", "Facing re-election challenges", "Losing party membership"],
+    "correctAnswer": "Getting new seats in Lok Sabha"
   },
   {
     "id": 10,
-    "question": "During the delimitation debate, the INDIA bloc also demanded how many years of seat protection for Lok Sabha constituencies?",
-    "options": [
-      "10 years",
-      "15 years",
-      "20 years",
-      "25 years"
-    ],
-    "correctAnswer": "25 years"
+    "question": "The Delimitation Bill is related to which fundamental aspect of India's parliamentary democracy?",
+    "options": ["Fiscal policy", "Electoral representation", "Foreign affairs", "Defence strategy"],
+    "correctAnswer": "Electoral representation"
   },
   {
     "id": 11,
-    "question": "Which independent constitutional body is primarily responsible for conducting delimitation exercises in India, affecting states like Telangana and Andhra Pradesh?",
-    "options": [
-      "Supreme Court of India",
-      "Parliament of India",
-      "Election Commission of India",
-      "Ministry of Home Affairs"
-    ],
-    "correctAnswer": "Election Commission of India"
+    "question": "In India, delimitation exercises, like the one discussed for the Delimitation Bill, are typically based on which demographic factor?",
+    "options": ["Economic growth", "Population census", "State revenue", "Geographic size"],
+    "correctAnswer": "Population census"
   },
   {
     "id": 12,
-    "question": "If a delimitation exercise based on a specific census year leads to an increase in Lok Sabha seats, how would this generally affect the potential representation of states like Telangana and Andhra Pradesh?",
-    "options": [
-      "It would lead to an immediate reduction in their existing seats.",
-      "It would decrease their representation due to population shifts.",
-      "It would potentially increase their representation based on the census data used.",
-      "It would only affect states in North India."
-    ],
-    "correctAnswer": "It would potentially increase their representation based on the census data used."
+    "question": "The process of redrawing boundaries for electoral constituencies, as proposed by the Delimitation Bill, is formally known as what in India?",
+    "options": ["Decentralization", "Delimitation", "Demarcation", "Devolution"],
+    "correctAnswer": "Delimitation"
   },
   {
     "id": 13,
-    "question": "Besides general women's reservation, a demand was made for a distinct quota for women from which specific groups within the proposed law?",
-    "options": [
-      "OBCs",
-      "Minorities",
-      "Scheduled Castes and Scheduled Tribes",
-      "Economically Weaker Sections"
-    ],
-    "correctAnswer": "Scheduled Castes and Scheduled Tribes"
+    "question": "According to Soumya Swaminathan, approximately what proportion of Indians are not adhering to ICMR diet norms?",
+    "options": ["Less than a quarter", "Nearly half", "Over three-quarters", "Almost all"],
+    "correctAnswer": "Nearly half"
   },
   {
     "id": 14,
-    "question": "The proposed women's reservation is intended to apply to which specific legislative bodies in India?",
-    "options": [
-      "Only Lok Sabha",
-      "Only State Assemblies",
-      "Lok Sabha and State Assemblies",
-      "Rajya Sabha and Legislative Councils"
-    ],
-    "correctAnswer": "Lok Sabha and State Assemblies"
+    "question": "What is a primary consequence in India of nearly half of its population not following ICMR diet norms?",
+    "options": ["Increased food exports", "Fuelling nutritional deficiencies", "Economic boom", "Decreased agricultural output"],
+    "correctAnswer": "Fuelling nutritional deficiencies"
   },
   {
     "id": 15,
-    "question": "What is the primary function of a Delimitation Commission during the exercise of redrawing electoral boundaries across various states?",
-    "options": [
-      "To elect new representatives",
-      "To redraw electoral boundaries",
-      "To register new voters",
-      "To monitor election campaigns"
-    ],
-    "correctAnswer": "To redraw electoral boundaries"
+    "question": "Which Indian organization is responsible for setting the diet norms mentioned in the news that nearly half of Indians are not following?",
+    "options": ["NITI Aayog", "Indian Council of Medical Research (ICMR)", "Food Safety and Standards Authority of India (FSSAI)", "Ministry of Health and Family Welfare"],
+    "correctAnswer": "Indian Council of Medical Research (ICMR)"
   },
   {
     "id": 16,
-    "question": "The opposition's worry about the delimitation process, as per the news, primarily stems from concerns about what potential outcome?",
-    "options": [
-      "Excessive election expenditure",
-      "Potential for gerrymandering and unfair seat allocation",
-      "Lack of public awareness",
-      "Introduction of electronic voting machines"
-    ],
-    "correctAnswer": "Potential for gerrymandering and unfair seat allocation"
+    "question": "Who highlighted the issue that nearly half of Indians are not following ICMR diet norms, leading to nutritional deficiencies?",
+    "options": ["Rajnath Singh", "S. Jaishankar", "Soumya Swaminathan", "Mamata Banerjee"],
+    "correctAnswer": "Soumya Swaminathan"
   },
   {
     "id": 17,
-    "question": "After receiving Cabinet approval, what is the current status of the Delimitation Bill regarding its parliamentary journey?",
-    "options": [
-      "It has been enacted into law",
-      "It is under parliamentary consideration for passage",
-      "It has been rejected by the Parliament",
-      "It is awaiting judicial review by the Supreme Court"
-    ],
-    "correctAnswer": "It is under parliamentary consideration for passage"
+    "question": "The widespread non-adherence to ICMR diet norms in India, leading to nutritional deficiencies, poses a significant challenge for public health initiatives in which regions?",
+    "options": ["Only urban centers", "Only rural areas", "All states and regions, including Telangana and Andhra Pradesh", "Primarily coastal states"],
+    "correctAnswer": "All states and regions, including Telangana and Andhra Pradesh"
   },
   {
     "id": 18,
-    "question": "The Election Commission recently took an action regarding the honorarium of judges for which type of tribunals that handle electoral matters?",
-    "options": [
-      "Consumer dispute tribunals",
-      "Environmental tribunals",
-      "Service related (SIR) tribunals",
-      "Land acquisition tribunals"
-    ],
-    "correctAnswer": "Service related (SIR) tribunals"
+    "question": "What generally characterizes 'nutritional deficiencies' in the context of the health report for India?",
+    "options": ["Excess calorie intake", "Insufficient intake of essential nutrients", "Overconsumption of protein", "Balanced diet"],
+    "correctAnswer": "Insufficient intake of essential nutrients"
   },
   {
     "id": 19,
-    "question": "For states that supported the use of the 1971 Census in delimitation, what was highlighted as a key benefit, as exemplified by a political party's justification for Tamil Nadu?",
-    "options": [
-      "It would simplify administrative processes.",
-      "It safeguards local interests and enhances existing political representation.",
-      "It ensures a uniform population distribution across all constituencies.",
-      "It reduces the number of constituencies."
-    ],
-    "correctAnswer": "It safeguards local interests and enhances existing political representation."
+    "question": "What are the potential long-term implications for India's workforce and human capital due to widespread nutritional deficiencies?",
+    "options": ["Enhanced productivity", "Reduced disease burden", "Impaired physical and cognitive development", "Increased life expectancy"],
+    "correctAnswer": "Impaired physical and cognitive development"
   },
   {
     "id": 20,
-    "question": "The government's push for the Delimitation Bill after Cabinet approval aims to introduce reforms primarily related to what aspect of governance?",
-    "options": [
-      "Financial regulations",
-      "Electoral seat allocation and reservation",
-      "Judicial appointments",
-      "Agricultural policies"
-    ],
-    "correctAnswer": "Electoral seat allocation and reservation"
+    "question": "According to health experts in India, what is the primary role of following recommended diet norms, such as those by ICMR?",
+    "options": ["To boost the economy", "To prevent and manage lifestyle diseases and deficiencies", "To increase food production", "To promote international trade"],
+    "correctAnswer": "To prevent and manage lifestyle diseases and deficiencies"
   },
   {
     "id": 21,
-    "question": "Congress's Imran Masood's statement, calling support for the delimitation Bill a 'historic blunder', signifies what sentiment regarding the bill?",
-    "options": [
-      "A minor disagreement on policy",
-      "A serious strategic mistake or opposition to the bill",
-      "A constitutional amendment proposal",
-      "A procedural error in the legislative process"
-    ],
-    "correctAnswer": "A serious strategic mistake or opposition to the bill"
+    "question": "The finding that nearly half of Indians are not following ICMR diet norms presents a significant challenge for which aspect of the Indian government's agenda?",
+    "options": ["Foreign policy", "Economic development", "Public health and welfare", "Defence modernization"],
+    "correctAnswer": "Public health and welfare"
   },
   {
     "id": 22,
-    "question": "As per the proposed law, what specific exercise must precede the actual implementation of the women's reservation in legislative bodies?",
-    "options": [
-      "A national referendum",
-      "A new economic policy",
-      "A delimitation exercise",
-      "A constitutional convention"
-    ],
-    "correctAnswer": "A delimitation exercise"
+    "question": "Generally, what is the focus of ICMR's diet guidelines for the Indian population?",
+    "options": ["Promoting fast food consumption", "Encouraging balanced nutrition for health and well-being", "Restricting all food intake", "Advocating for single-food diets"],
+    "correctAnswer": "Encouraging balanced nutrition for health and well-being"
   },
   {
     "id": 23,
-    "question": "The proposed implementation timeline for women's reservation, linked to the 2029 elections, implies what about the current parliamentary term?",
-    "options": [
-      "Women's reservation will be implemented immediately.",
-      "The current Lok Sabha will not see the implementation of the reservation.",
-      "The delimitation exercise will be completed within a year.",
-      "All state assemblies will be dissolved immediately."
-    ],
-    "correctAnswer": "The current Lok Sabha will not see the implementation of the reservation."
+    "question": "Soumya Swaminathan, who highlighted the issue of diet norms in India, is widely recognized for her expertise in which field?",
+    "options": ["Economics", "Environmental science", "Pediatrics and clinical research", "Political science"],
+    "correctAnswer": "Pediatrics and clinical research"
   },
   {
     "id": 24,
-    "question": "A key objective of any scientifically carried out delimitation exercise in India is to ensure what regarding constituencies?",
-    "options": [
-      "All constituencies have equal financial resources.",
-      "All constituencies have roughly equal voter populations.",
-      "All constituencies have equal geographical area.",
-      "All constituencies are reserved for specific groups."
-    ],
-    "correctAnswer": "All constituencies have roughly equal voter populations."
+    "question": "The current diet patterns in India, as indicated by the ICMR report, suggest a need for increased awareness campaigns on what subject across all states, including Telangana and Andhra Pradesh?",
+    "options": ["Digital literacy", "Sustainable farming practices", "Healthy eating and nutrition", "Financial planning"],
+    "correctAnswer": "Healthy eating and nutrition"
   },
   {
     "id": 25,
-    "question": "Beyond conducting elections, the Election Commission of India's general role includes which important process for maintaining accurate voter lists across states?",
-    "options": [
-      "Electoral bond issuance",
-      "Special Summary Revision of electoral rolls",
-      "Judicial review of election results",
-      "Appointment of presiding officers"
-    ],
-    "correctAnswer": "Special Summary Revision of electoral rolls"
+    "question": "Nutritional deficiencies, a major public health concern highlighted in India, fall under which category of health problems?",
+    "options": ["Communicable diseases", "Mental health disorders", "Non-communicable diseases and malnutrition", "Autoimmune conditions"],
+    "correctAnswer": "Non-communicable diseases and malnutrition"
   }
 ]

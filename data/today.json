@@ -1,152 +1,277 @@
 [
   {
     "id": 1,
-    "question": "What is the central legislative topic frequently mentioned in the provided news headlines that directly impacts electoral constituencies in states like Telangana and Andhra Pradesh?",
-    "options": ["Farm Bill Amendments", "Delimitation Bill", "Economic Reforms Act", "Interstate Water Disputes Resolution"],
-    "correctAnswer": "Delimitation Bill"
+    "question": "The recent discussions concerning the delimitation of constituencies, as highlighted in news, primarily address differences in what aspect?",
+    "options": [
+      "Voter registration numbers and electoral rolls",
+      "Sizes of existing constituencies and their electorates",
+      "Political party strongholds and their influence",
+      "Geographical area and population density within districts"
+    ],
+    "correctAnswer": "Sizes of existing constituencies and their electorates"
   },
   {
     "id": 2,
-    "question": "PM Modi, in his message amid the delimitation debate, emphasized the concept of 'Nari Shakti'. What is the general implication of this term in the context of legislative representation for women across states including Andhra Pradesh?",
-    "options": ["Promoting women's leadership in local governance only", "Increasing women's participation in national defense", "Enhancing women's empowerment and representation, potentially through reservation", "Encouraging women's entrepreneurship in rural areas"],
-    "correctAnswer": "Enhancing women's empowerment and representation, potentially through reservation"
+    "question": "The current territorial constituencies in Andhra Pradesh and Telangana (earlier undivided AP) were last redrawn based on the recommendations of the Delimitation Commission, which primarily used population data from which census?",
+    "options": [
+      "1971 Census",
+      "1981 Census",
+      "1991 Census",
+      "2001 Census"
+    ],
+    "correctAnswer": "2001 Census"
   },
   {
     "id": 3,
-    "question": "The Delimitation Bill is currently a subject of intense political debate in India. How does the implementation of such a bill directly affect the electoral map of states like Telangana?",
-    "options": ["It changes the state's official language.", "It redefines administrative district boundaries.", "It redraws the boundaries of parliamentary and assembly constituencies.", "It alters the state's financial autonomy."],
-    "correctAnswer": "It redraws the boundaries of parliamentary and assembly constituencies."
+    "question": "Which Constitutional Amendment froze the total number of Lok Sabha and Assembly seats for each state, including Andhra Pradesh and Telangana, until the first census after 2026?",
+    "options": [
+      "42nd Amendment",
+      "61st Amendment",
+      "84th Amendment",
+      "101st Amendment"
+    ],
+    "correctAnswer": "84th Amendment"
   },
   {
     "id": 4,
-    "question": "According to the news context, which prominent Congress leader recently reached out to DMK supremo Stalin regarding opposition to the Delimitation Bill, a bill that affects all states including Andhra Pradesh?",
-    "options": ["Sonia Gandhi", "Mallikarjun Kharge", "Rahul Gandhi", "Jairam Ramesh"],
-    "correctAnswer": "Rahul Gandhi"
+    "question": "The Andhra Pradesh Reorganisation Act, 2014, originally included a provision for increasing the number of assembly seats in both Andhra Pradesh and Telangana. What is the current status of this provision?",
+    "options": [
+      "It has been fully implemented for both states.",
+      "It has been implemented only for Telangana, but not Andhra Pradesh.",
+      "It has been put on hold due to the national freeze on delimitation.",
+      "It was struck down by the Supreme Court as unconstitutional."
+    ],
+    "correctAnswer": "It has been put on hold due to the national freeze on delimitation."
   },
   {
     "id": 5,
-    "question": "DMK supremo Stalin's initial response when approached by Rahul Gandhi to oppose the Delimitation Bill was that 'history will judge us.' What does this statement imply about the political decision-making on this bill concerning states like Telangana?",
-    "options": ["DMK's immediate and strong opposition to the bill.", "DMK's firm support for the bill.", "DMK's cautious and deliberative approach, acknowledging long-term implications.", "DMK's complete indifference to the bill."],
-    "correctAnswer": "DMK's cautious and deliberative approach, acknowledging long-term implications."
+    "question": "With reference to the news about National Highway projects, which major NH corridor connects Hyderabad, Telangana, to Vijayawada, Andhra Pradesh?",
+    "options": [
+      "NH 44",
+      "NH 65",
+      "NH 16",
+      "NH 765"
+    ],
+    "correctAnswer": "NH 65"
   },
   {
     "id": 6,
-    "question": "The Delimitation Bill debate involves various political parties. What is one of the main criticisms or points of contention raised by the opposition, as alluded to in the headlines, regarding its potential impact on states like Telangana and Andhra Pradesh?",
-    "options": ["It proposes an increase in states' tax share.", "It might lead to significant changes in political representation.", "It aims to privatize public sector undertakings.", "It seeks to abolish the Rajya Sabha."],
-    "correctAnswer": "It might lead to significant changes in political representation."
+    "question": "A major ongoing National Highway project in Andhra Pradesh aims to improve coastal connectivity along the Bay of Bengal. Which corridor does this refer to, which includes significant NH development?",
+    "options": [
+      "Hyderabad-Bengaluru Industrial Corridor",
+      "Vizag-Chennai Industrial Corridor",
+      "East Coast Economic Corridor (ECEC)",
+      "Golden Quadrilateral Bypass"
+    ],
+    "correctAnswer": "East Coast Economic Corridor (ECEC)"
   },
   {
     "id": 7,
-    "question": "Jairam Ramesh, a Congress leader, used a 'filmy jibe' during the delimitation battle. While the specific jibe is not critical, what does this indicate about the nature of the political discourse surrounding the bill which affects states like Andhra Pradesh?",
-    "options": ["The debate is highly academic and formal.", "The debate is often characterized by sharp political exchanges and rhetoric.", "The debate is focused on cultural aspects rather than legislative.", "The debate is largely ignored by national leaders."],
-    "correctAnswer": "The debate is often characterized by sharp political exchanges and rhetoric."
+    "question": "The Regional Ring Road (RRR) is a significant upcoming infrastructure project aimed at improving connectivity around the capital city of which South Indian state?",
+    "options": [
+      "Andhra Pradesh",
+      "Karnataka",
+      "Telangana",
+      "Tamil Nadu"
+    ],
+    "correctAnswer": "Telangana"
   },
   {
     "id": 8,
-    "question": "The delimitation debate has seen leaders from various parties, including Congress and DMK, engaging in discussions. What is the fundamental process that delimitation aims to achieve for electoral constituencies across India, including in Telangana and Andhra Pradesh?",
-    "options": ["To standardize voter registration procedures.", "To ensure equal representation based on population.", "To increase the number of polling booths.", "To centralize election commission powers."],
-    "correctAnswer": "To ensure equal representation based on population."
+    "question": "According to the recent news about National Highway projects, what new factor will be considered for awarding tenders, in addition to the lowest financial bid?",
+    "options": [
+      "Contractor's political affiliation and lobbying efforts",
+      "Quality parameters and technical competence of the bidder",
+      "Speed of project completion as the sole criterion",
+      "Local employment generation and CSR initiatives"
+    ],
+    "correctAnswer": "Quality parameters and technical competence of the bidder"
   },
   {
     "id": 9,
-    "question": "The news mentions Sonia, Rahul, and Kharge planning to meet Stalin to 'reverse DMK decision to support delimitation bill.' This highlights a significant aspect of alliance politics concerning a bill impacting all states, including Telangana. What does this suggest about the Congress party's stance on the bill?",
-    "options": ["They are strongly in favor of the bill.", "They are trying to garner broader opposition against the bill.", "They are neutral on the bill's provisions.", "They believe the bill is unnecessary."],
-    "correctAnswer": "They are trying to garner broader opposition against the bill."
+    "question": "What is the name of the new integrated secretariat building in Telangana, inaugurated in 2023, named after a prominent Indian statesman?",
+    "options": [
+      "P.V. Narasimha Rao State Secretariat",
+      "Dr. B.R. Ambedkar Telangana State Secretariat",
+      "K. Chandrashekar Rao Administrative Complex",
+      "Sardar Vallabhbhai Patel State Bhavan"
+    ],
+    "correctAnswer": "Dr. B.R. Ambedkar Telangana State Secretariat"
   },
   {
     "id": 10,
-    "question": "The Delimitation Bill is often associated with the concept of 'women's reservation' in legislative bodies. If implemented, how would this bill potentially impact the number of seats reserved for women in the legislative assemblies of states like Andhra Pradesh and Telangana?",
-    "options": ["It would lead to a reduction in women's reserved seats.", "It would introduce or increase the reservation of seats for women.", "It would only affect local body elections, not state assemblies.", "It would abolish all existing reservations."],
-    "correctAnswer": "It would introduce or increase the reservation of seats for women."
+    "question": "What is the proposed executive capital of Andhra Pradesh, as per the recent multi-capital policy of the state government?",
+    "options": [
+      "Amaravati",
+      "Kurnool",
+      "Visakhapatnam",
+      "Vijayawada"
+    ],
+    "correctAnswer": "Visakhapatnam"
   },
   {
     "id": 11,
-    "question": "Sharad Pawar, a senior political leader, was mentioned in the context of the delimitation debate. While specific details of his stance are not provided in the headlines, his involvement signifies the debate's reach across various political factions in India, including those that might influence regional politics in states like Telangana. What does this indicate about the bill's national importance?",
-    "options": ["It is a minor bill with limited political interest.", "It has generated widespread discussion and significant political maneuvering.", "It is a bill primarily focused on a single state's issues.", "It is an administrative amendment with no political implications."],
-    "correctAnswer": "It has generated widespread discussion and significant political maneuvering."
+    "question": "On what date is Telangana State Formation Day celebrated annually, marking its separation from Andhra Pradesh?",
+    "options": [
+      "January 26",
+      "June 2",
+      "August 15",
+      "November 1"
+    ],
+    "correctAnswer": "June 2"
   },
   {
     "id": 12,
-    "question": "The DMK 'fired back' at Congress, stating Congress 'switches alliances for petty gains' amid the delimitation rift. This highlights the political dynamics surrounding the bill which affects states like Andhra Pradesh. What does this reveal about the inter-party relations during this legislative debate?",
-    "options": ["Complete harmony and agreement.", "Instances of political friction and accusations.", "Joint efforts towards consensus building.", "A focus on non-political matters."],
-    "correctAnswer": "Instances of political friction and accusations."
+    "question": "Who is the current Governor of Andhra Pradesh, appointed in February 2023?",
+    "options": [
+      "Tamilisai Soundararajan",
+      "S. Abdul Nazeer",
+      "Biswabhusan Harichandan",
+      "E.S.L. Narasimhan"
+    ],
+    "correctAnswer": "S. Abdul Nazeer"
   },
   {
     "id": 13,
-    "question": "The Delimitation Bill often necessitates a fresh census for its effective implementation. What is the primary reason a new census is considered crucial before redrawing constituencies in states like Telangana and Andhra Pradesh?",
-    "options": ["To update voter ID cards.", "To collect current population data for fair representation.", "To determine the literacy rate of the populace.", "To assess the economic growth of the state."],
-    "correctAnswer": "To collect current population data for fair representation."
+    "question": "Who assumed office as the Chief Minister of Telangana after the 2023 Assembly elections?",
+    "options": [
+      "K. Chandrashekar Rao",
+      "Revanth Reddy",
+      "Bandi Sanjay Kumar",
+      "Etela Rajender"
+    ],
+    "correctAnswer": "Revanth Reddy"
   },
   {
     "id": 14,
-    "question": "When PM Modi stated, \"'Nari shakti suffers when party interest comes 1st' amid delimitation debate,\" it was a message to the opposition. What was the underlying appeal or criticism embedded in this statement regarding the bill's impact, especially for states like Andhra Pradesh?",
-    "options": ["Opposition parties are prioritizing national security over women's rights.", "Opposition parties are hindering women's empowerment by opposing the bill for political reasons.", "Opposition parties are neglecting economic development for women.", "Opposition parties are not allowing women to campaign freely."],
-    "correctAnswer": "Opposition parties are hindering women's empowerment by opposing the bill for political reasons."
+    "question": "Who is the current Chief Minister of Andhra Pradesh, leading the YSR Congress Party?",
+    "options": [
+      "N. Chandrababu Naidu",
+      "Y. S. Jagan Mohan Reddy",
+      "Pawan Kalyan",
+      "Nara Lokesh"
+    ],
+    "correctAnswer": "Y. S. Jagan Mohan Reddy"
   },
   {
     "id": 15,
-    "question": "The Delimitation Bill, if passed and implemented, would primarily aim to achieve what for legislative bodies across India, including in Telangana?",
-    "options": ["Increase the salary of elected representatives.", "Provide proportionate representation to different segments of the population.", "Reduce the total number of parliamentary sessions.", "Expand the powers of the President."],
-    "correctAnswer": "Provide proportionate representation to different segments of the population."
+    "question": "Which major multi-stage lift irrigation project in Telangana is often referred to as a 'mega project' and a lifeline for the state?",
+    "options": [
+      "Polavaram Project",
+      "Kaleshwaram Project",
+      "Nagarjuna Sagar Project",
+      "Sriram Sagar Project"
+    ],
+    "correctAnswer": "Kaleshwaram Project"
   },
   {
     "id": 16,
-    "question": "The debate around the Delimitation Bill, as captured in the headlines, involved leaders making strong political statements. What does this signify about the perceived stakes of the bill for political parties and their hold on power in states like Andhra Pradesh?",
-    "options": ["The bill is seen as a minor administrative change.", "The bill is viewed as having significant long-term political ramifications.", "The bill is purely ceremonial.", "The bill's outcome is irrelevant to state politics."],
-    "correctAnswer": "The bill is viewed as having significant long-term political ramifications."
+    "question": "Which city in Andhra Pradesh is recognized as a major port city, industrial hub, and is also proposed as the executive capital?",
+    "options": [
+      "Guntur",
+      "Tirupati",
+      "Kakinada",
+      "Visakhapatnam"
+    ],
+    "correctAnswer": "Visakhapatnam"
   },
   {
     "id": 17,
-    "question": "Which institution is typically responsible for carrying out the process of delimitation of constituencies in India, a process crucial for states like Telangana and Andhra Pradesh?",
-    "options": ["Supreme Court of India", "Election Commission of India", "Parliament of India directly", "NITI Aayog"],
-    "correctAnswer": "Election Commission of India"
+    "question": "Which area in Hyderabad is a prominent IT and financial district, home to many multinational corporations?",
+    "options": [
+      "Charminar",
+      "Gachibowli",
+      "Secunderabad",
+      "Begumpet"
+    ],
+    "correctAnswer": "Gachibowli"
   },
   {
     "id": 18,
-    "question": "The news context frequently mentions the 'Delimitation Bill.' What is the general time frame associated with the implementation of a delimitation exercise for legislative constituencies in India, including states like Andhra Pradesh, once the bill is passed?",
-    "options": ["Immediately after presidential assent.", "After a new census and subsequent review.", "Within one month of parliamentary approval.", "Only in the year of a general election."],
-    "correctAnswer": "After a new census and subsequent review."
+    "question": "Which major Hindu festival is widely celebrated in Andhra Pradesh and Telangana, featuring traditional harvest celebrations, often referred to by a similar name as Pongal?",
+    "options": [
+      "Ganesh Chaturthi",
+      "Sankranti",
+      "Diwali",
+      "Holi"
+    ],
+    "correctAnswer": "Sankranti"
   },
   {
     "id": 19,
-    "question": "CJP's Dipke targeted the Centre over the Delimitation Bill, stating 'Feeding off taxpayers' money.' What general concern does this criticism suggest regarding the legislative process or the bill itself, which impacts all states including Telangana?",
-    "options": ["The bill is not cost-effective or transparent in its execution.", "The bill proposes new taxes on citizens.", "The bill eliminates welfare schemes.", "The bill primarily benefits large corporations."],
-    "correctAnswer": "The bill is not cost-effective or transparent in its execution."
+    "question": "Which UNESCO World Heritage site is located in Telangana, famous for its intricate Kakatiya architecture?",
+    "options": [
+      "Charminar",
+      "Golconda Fort",
+      "Ramappa Temple (Kakatiya Rudreshwara Temple)",
+      "Thousand Pillar Temple"
+    ],
+    "correctAnswer": "Ramappa Temple (Kakatiya Rudreshwara Temple)"
   },
   {
     "id": 20,
-    "question": "The Delimitation Bill's discussion often involves questions of fairness and equal representation. Why is the principle of 'one person, one vote, one value' particularly important when redrawing constituency boundaries in populous states like Andhra Pradesh and Telangana?",
-    "options": ["To ensure linguistic diversity is maintained.", "To prevent geographical fragmentation.", "To uphold democratic principles and prevent vote dilution.", "To promote a multi-party system."],
-    "correctAnswer": "To uphold democratic principles and prevent vote dilution."
+    "question": "The Andhra Pradesh government launched which scheme to provide financial assistance to mothers for sending their children to schools, including private institutions?",
+    "options": [
+      "Amma Vodi",
+      "Jagananna Vidya Deevena",
+      "YSR Rythu Bharosa",
+      "Pedalandariki Illu"
+    ],
+    "correctAnswer": "Amma Vodi"
   },
   {
     "id": 21,
-    "question": "What is a key historical factor that has made delimitation exercises politically sensitive for various states in India, including Telangana and Andhra Pradesh?",
-    "options": ["Changes in administrative language policies.", "Fears of losing political representation due to population stabilization efforts.", "Disputes over national borders.", "Debates over national emblems."],
-    "correctAnswer": "Fears of losing political representation due to population stabilization efforts."
+    "question": "What is the flagship industrial policy of Telangana known for its single-window clearance system, aimed at fast-tracking industrial approvals?",
+    "options": [
+      "TS-iPASS",
+      "TS-Industrial Hub",
+      "Make in Telangana",
+      "Invest Telangana"
+    ],
+    "correctAnswer": "TS-iPASS"
   },
   {
     "id": 22,
-    "question": "The current political landscape shows various parties reacting to the Delimitation Bill. What does the strong engagement of national parties like Congress and regional parties like DMK (whose decisions can influence other regional parties including those in TS/AP) indicate about the bill's potential reach?",
-    "options": ["It is limited to a few specific states.", "It has nationwide implications for electoral politics.", "It is a symbolic bill without real impact.", "It is a temporary measure for a special session."],
-    "correctAnswer": "It has nationwide implications for electoral politics."
+    "question": "Which famous hill shrine in Andhra Pradesh attracts millions of devotees annually, dedicated to Lord Venkateswara?",
+    "options": [
+      "Srisailam Temple",
+      "Simhachalam Temple",
+      "Tirumala Venkateswara Temple",
+      "Kanaka Durga Temple"
+    ],
+    "correctAnswer": "Tirumala Venkateswara Temple"
   },
   {
     "id": 23,
-    "question": "Rahul Gandhi and other senior Congress leaders' efforts to influence DMK's stance on the Delimitation Bill suggest an attempt to form a united front. Against whom is this united front primarily being organized concerning a bill affecting states like Telangana?",
-    "options": ["The judiciary.", "The ruling party/coalition at the Centre.", "State governments opposing the bill.", "International organizations."],
-    "correctAnswer": "The ruling party/coalition at the Centre."
+    "question": "Hyderabad Metro Rail operates across how many fully operational corridors, connecting various parts of the city?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "3"
   },
   {
     "id": 24,
-    "question": "In the context of the Delimitation Bill, PM Modi's reference to 'Nari Shakti' is seen as an endorsement of specific legislative action. What specific type of legislative action is widely understood to be linked to this term and the Delimitation Bill?",
-    "options": ["Reservation for women in public sector jobs.", "Quotas for women in educational institutions.", "Reservation of seats for women in Parliament and State Assemblies.", "Schemes for financial assistance to women entrepreneurs."],
-    "correctAnswer": "Reservation of seats for women in Parliament and State Assemblies."
+    "question": "In the most recent general elections (Lok Sabha) and state assembly elections held in Andhra Pradesh (2019), which political party emerged as the dominant force, forming the state government?",
+    "options": [
+      "Telugu Desam Party (TDP)",
+      "Yuvajana Sramika Rythu Congress Party (YSRCP)",
+      "Jana Sena Party (JSP)",
+      "Bharatiya Janata Party (BJP)"
+    ],
+    "correctAnswer": "Yuvajana Sramika Rythu Congress Party (YSRCP)"
   },
   {
     "id": 25,
-    "question": "The Delimitation Bill debate has involved discussions about the 'special session' of Parliament. What is the typical purpose of a 'special session' in the Indian parliamentary system when dealing with significant legislation like the Delimitation Bill, which impacts all states including Andhra Pradesh?",
-    "options": ["To approve the annual budget.", "To address urgent or significant legislative matters outside the regular schedule.", "To elect new Members of Parliament.", "To review judicial appointments."],
-    "correctAnswer": "To address urgent or significant legislative matters outside the regular schedule."
+    "question": "In the Telangana Assembly elections held in late 2023, which political party successfully formed the government?",
+    "options": [
+      "Bharat Rashtra Samithi (BRS)",
+      "Indian National Congress (INC)",
+      "Bharatiya Janata Party (BJP)",
+      "All India Majlis-e-Ittehadul Muslimeen (AIMIM)"
+    ],
+    "correctAnswer": "Indian National Congress (INC)"
   }
 ]

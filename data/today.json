@@ -1,277 +1,152 @@
 [
   {
     "id": 1,
-    "question": "The recent discussions concerning the delimitation of constituencies, as highlighted in news, primarily address differences in what aspect?",
-    "options": [
-      "Voter registration numbers and electoral rolls",
-      "Sizes of existing constituencies and their electorates",
-      "Political party strongholds and their influence",
-      "Geographical area and population density within districts"
-    ],
-    "correctAnswer": "Sizes of existing constituencies and their electorates"
+    "question": "Which prominent leader from Andhra Pradesh recently expressed support for the Women's Reservation and Delimitation Bills?",
+    "options": ["Jagan Mohan Reddy", "N Chandrababu Naidu", "K Chandrashekar Rao", "Pawan Kalyan"],
+    "correctAnswer": "N Chandrababu Naidu"
   },
   {
     "id": 2,
-    "question": "The current territorial constituencies in Andhra Pradesh and Telangana (earlier undivided AP) were last redrawn based on the recommendations of the Delimitation Commission, which primarily used population data from which census?",
-    "options": [
-      "1971 Census",
-      "1981 Census",
-      "1991 Census",
-      "2001 Census"
-    ],
-    "correctAnswer": "2001 Census"
+    "question": "N Chandrababu Naidu, a key political figure, is primarily associated with which Indian state?",
+    "options": ["Telangana", "Karnataka", "Andhra Pradesh", "Tamil Nadu"],
+    "correctAnswer": "Andhra Pradesh"
   },
   {
     "id": 3,
-    "question": "Which Constitutional Amendment froze the total number of Lok Sabha and Assembly seats for each state, including Andhra Pradesh and Telangana, until the first census after 2026?",
-    "options": [
-      "42nd Amendment",
-      "61st Amendment",
-      "84th Amendment",
-      "101st Amendment"
-    ],
-    "correctAnswer": "84th Amendment"
+    "question": "What percentage of reservation for women in the Lok Sabha and state assemblies is proposed by the bills supported by N Chandrababu Naidu?",
+    "options": ["25%", "33%", "40%", "50%"],
+    "correctAnswer": "33%"
   },
   {
     "id": 4,
-    "question": "The Andhra Pradesh Reorganisation Act, 2014, originally included a provision for increasing the number of assembly seats in both Andhra Pradesh and Telangana. What is the current status of this provision?",
-    "options": [
-      "It has been fully implemented for both states.",
-      "It has been implemented only for Telangana, but not Andhra Pradesh.",
-      "It has been put on hold due to the national freeze on delimitation.",
-      "It was struck down by the Supreme Court as unconstitutional."
-    ],
-    "correctAnswer": "It has been put on hold due to the national freeze on delimitation."
+    "question": "The Women's Reservation and Delimitation Bills, which N Chandrababu Naidu endorsed, primarily aim to enhance representation for which specific group?",
+    "options": ["Economically Weaker Sections", "Minority Communities", "Women", "Farmers"],
+    "correctAnswer": "Women"
   },
   {
     "id": 5,
-    "question": "With reference to the news about National Highway projects, which major NH corridor connects Hyderabad, Telangana, to Vijayawada, Andhra Pradesh?",
-    "options": [
-      "NH 44",
-      "NH 65",
-      "NH 16",
-      "NH 765"
-    ],
-    "correctAnswer": "NH 65"
+    "question": "Which major concern regarding delimitation potentially affecting southern states did N Chandrababu Naidu specifically address?",
+    "options": ["Decrease in financial allocation", "Loss of cultural identity", "Potential reduction in political representation", "Environmental impact"],
+    "correctAnswer": "Potential reduction in political representation"
   },
   {
     "id": 6,
-    "question": "A major ongoing National Highway project in Andhra Pradesh aims to improve coastal connectivity along the Bay of Bengal. Which corridor does this refer to, which includes significant NH development?",
-    "options": [
-      "Hyderabad-Bengaluru Industrial Corridor",
-      "Vizag-Chennai Industrial Corridor",
-      "East Coast Economic Corridor (ECEC)",
-      "Golden Quadrilateral Bypass"
-    ],
-    "correctAnswer": "East Coast Economic Corridor (ECEC)"
+    "question": "According to N Chandrababu Naidu's assurance, what would be the outcome for southern states regarding representation after the proposed delimitation?",
+    "options": ["Reduced representation", "No change in representation", "Increased representation", "Representation based on historical data"],
+    "correctAnswer": "Increased representation"
   },
   {
     "id": 7,
-    "question": "The Regional Ring Road (RRR) is a significant upcoming infrastructure project aimed at improving connectivity around the capital city of which South Indian state?",
-    "options": [
-      "Andhra Pradesh",
-      "Karnataka",
-      "Telangana",
-      "Tamil Nadu"
-    ],
-    "correctAnswer": "Telangana"
+    "question": "The Women's Reservation and Delimitation Bills, supported by N Chandrababu Naidu, were introduced by which government?",
+    "options": ["UPA government", "NDA government", "Third Front coalition", "State coalition government"],
+    "correctAnswer": "NDA government"
   },
   {
     "id": 8,
-    "question": "According to the recent news about National Highway projects, what new factor will be considered for awarding tenders, in addition to the lowest financial bid?",
-    "options": [
-      "Contractor's political affiliation and lobbying efforts",
-      "Quality parameters and technical competence of the bidder",
-      "Speed of project completion as the sole criterion",
-      "Local employment generation and CSR initiatives"
-    ],
-    "correctAnswer": "Quality parameters and technical competence of the bidder"
+    "question": "Besides the Women's Reservation Bill, what other significant legislative bill did N Chandrababu Naidu push for ahead of the special parliamentary session?",
+    "options": ["Goods and Services Tax Bill", "Farm Laws Repeal Bill", "Delimitation Bill", "Labour Code Bill"],
+    "correctAnswer": "Delimitation Bill"
   },
   {
     "id": 9,
-    "question": "What is the name of the new integrated secretariat building in Telangana, inaugurated in 2023, named after a prominent Indian statesman?",
-    "options": [
-      "P.V. Narasimha Rao State Secretariat",
-      "Dr. B.R. Ambedkar Telangana State Secretariat",
-      "K. Chandrashekar Rao Administrative Complex",
-      "Sardar Vallabhbhai Patel State Bhavan"
-    ],
-    "correctAnswer": "Dr. B.R. Ambedkar Telangana State Secretariat"
+    "question": "N Chandrababu Naidu described his support for the bills as being on the 'right side of history' in the context of which major national legislative reform?",
+    "options": ["Judicial reforms", "Economic liberalization", "Women's Reservation and Delimitation", "Education policy overhaul"],
+    "correctAnswer": "Women's Reservation and Delimitation"
   },
   {
     "id": 10,
-    "question": "What is the proposed executive capital of Andhra Pradesh, as per the recent multi-capital policy of the state government?",
-    "options": [
-      "Amaravati",
-      "Kurnool",
-      "Visakhapatnam",
-      "Vijayawada"
-    ],
-    "correctAnswer": "Visakhapatnam"
+    "question": "N Chandrababu Naidu is the leader of which political party, a prominent one in Andhra Pradesh?",
+    "options": ["YSR Congress Party", "Bharat Rashtra Samithi", "Telugu Desam Party", "Jana Sena Party"],
+    "correctAnswer": "Telugu Desam Party"
   },
   {
     "id": 11,
-    "question": "On what date is Telangana State Formation Day celebrated annually, marking its separation from Andhra Pradesh?",
-    "options": [
-      "January 26",
-      "June 2",
-      "August 15",
-      "November 1"
-    ],
-    "correctAnswer": "June 2"
+    "question": "What two types of legislative bills did N Chandrababu Naidu advocate for to specifically enhance women's representation and electoral adjustments?",
+    "options": ["Education and Healthcare Bills", "Agriculture and Industry Bills", "Women's Reservation and Delimitation Bills", "Financial and Taxation Bills"],
+    "correctAnswer": "Women's Reservation and Delimitation Bills"
   },
   {
     "id": 12,
-    "question": "Who is the current Governor of Andhra Pradesh, appointed in February 2023?",
-    "options": [
-      "Tamilisai Soundararajan",
-      "S. Abdul Nazeer",
-      "Biswabhusan Harichandan",
-      "E.S.L. Narasimhan"
-    ],
-    "correctAnswer": "S. Abdul Nazeer"
+    "question": "Which specific legislative bodies are mentioned as beneficiaries of the proposed 33% reservation for women in N Chandrababu Naidu's comments?",
+    "options": ["Panchayats and Municipalities", "Lok Sabha and State Assemblies", "Rajya Sabha and Legislative Councils", "District and Zilla Parishads"],
+    "correctAnswer": "Lok Sabha and State Assemblies"
   },
   {
     "id": 13,
-    "question": "Who assumed office as the Chief Minister of Telangana after the 2023 Assembly elections?",
-    "options": [
-      "K. Chandrashekar Rao",
-      "Revanth Reddy",
-      "Bandi Sanjay Kumar",
-      "Etela Rajender"
-    ],
-    "correctAnswer": "Revanth Reddy"
+    "question": "In the context of N Chandrababu Naidu's statements, what long-standing demand do the Women's Reservation and Delimitation Bills aim to address?",
+    "options": ["Demand for state bifurcation", "Demand for special category status", "Demand for women's representation", "Demand for agricultural subsidies"],
+    "correctAnswer": "Demand for women's representation"
   },
   {
     "id": 14,
-    "question": "Who is the current Chief Minister of Andhra Pradesh, leading the YSR Congress Party?",
-    "options": [
-      "N. Chandrababu Naidu",
-      "Y. S. Jagan Mohan Reddy",
-      "Pawan Kalyan",
-      "Nara Lokesh"
-    ],
-    "correctAnswer": "Y. S. Jagan Mohan Reddy"
+    "question": "Which specific region's concerns about delimitation did N Chandrababu Naidu address, assuring increased representation?",
+    "options": ["Northern states", "Eastern states", "Southern states", "Western states"],
+    "correctAnswer": "Southern states"
   },
   {
     "id": 15,
-    "question": "Which major multi-stage lift irrigation project in Telangana is often referred to as a 'mega project' and a lifeline for the state?",
-    "options": [
-      "Polavaram Project",
-      "Kaleshwaram Project",
-      "Nagarjuna Sagar Project",
-      "Sriram Sagar Project"
-    ],
-    "correctAnswer": "Kaleshwaram Project"
+    "question": "What is the minimum proposed percentage of women's reservation in state assemblies, as supported by N Chandrababu Naidu?",
+    "options": ["20%", "30%", "33%", "40%"],
+    "correctAnswer": "33%"
   },
   {
     "id": 16,
-    "question": "Which city in Andhra Pradesh is recognized as a major port city, industrial hub, and is also proposed as the executive capital?",
-    "options": [
-      "Guntur",
-      "Tirupati",
-      "Kakinada",
-      "Visakhapatnam"
-    ],
-    "correctAnswer": "Visakhapatnam"
+    "question": "The concept of 'delimitation' primarily refers to what process in a democratic setup, as discussed in relation to N Chandrababu Naidu's statements?",
+    "options": ["Allocation of financial grants", "Appointment of judicial members", "Redrawing of electoral constituency boundaries", "Regulation of political party funding"],
+    "correctAnswer": "Redrawing of electoral constituency boundaries"
   },
   {
     "id": 17,
-    "question": "Which area in Hyderabad is a prominent IT and financial district, home to many multinational corporations?",
-    "options": [
-      "Charminar",
-      "Gachibowli",
-      "Secunderabad",
-      "Begumpet"
-    ],
-    "correctAnswer": "Gachibowli"
+    "question": "N Chandrababu Naidu's support for the Women's Reservation Bill and delimitation is seen in the context of a special session of which legislative body?",
+    "options": ["Andhra Pradesh Legislative Assembly", "Telangana Legislative Assembly", "Parliament of India", "NITI Aayog"],
+    "correctAnswer": "Parliament of India"
   },
   {
     "id": 18,
-    "question": "Which major Hindu festival is widely celebrated in Andhra Pradesh and Telangana, featuring traditional harvest celebrations, often referred to by a similar name as Pongal?",
-    "options": [
-      "Ganesh Chaturthi",
-      "Sankranti",
-      "Diwali",
-      "Holi"
-    ],
-    "correctAnswer": "Sankranti"
+    "question": "What was N Chandrababu Naidu's general sentiment regarding the potential impact of delimitation on southern states?",
+    "options": ["Concerned about negative impact", "Neutral, awaiting outcome", "Positive, assuring increased representation", "Strongly opposed to the process"],
+    "correctAnswer": "Positive, assuring increased representation"
   },
   {
     "id": 19,
-    "question": "Which UNESCO World Heritage site is located in Telangana, famous for its intricate Kakatiya architecture?",
-    "options": [
-      "Charminar",
-      "Golconda Fort",
-      "Ramappa Temple (Kakatiya Rudreshwara Temple)",
-      "Thousand Pillar Temple"
-    ],
-    "correctAnswer": "Ramappa Temple (Kakatiya Rudreshwara Temple)"
+    "question": "Which political alliance currently governs at the center and introduced the bills supported by N Chandrababu Naidu?",
+    "options": ["Indian National Developmental Inclusive Alliance (INDIA)", "United Progressive Alliance (UPA)", "National Democratic Alliance (NDA)", "Left Front"],
+    "correctAnswer": "National Democratic Alliance (NDA)"
   },
   {
     "id": 20,
-    "question": "The Andhra Pradesh government launched which scheme to provide financial assistance to mothers for sending their children to schools, including private institutions?",
-    "options": [
-      "Amma Vodi",
-      "Jagananna Vidya Deevena",
-      "YSR Rythu Bharosa",
-      "Pedalandariki Illu"
-    ],
-    "correctAnswer": "Amma Vodi"
+    "question": "What is the stated primary objective of the Women's Reservation Bill, as highlighted by leaders like N Chandrababu Naidu?",
+    "options": ["Promoting women's entrepreneurship", "Ensuring gender equality in education", "Enhancing women's political representation", "Providing women's healthcare access"],
+    "correctAnswer": "Enhancing women's political representation"
   },
   {
     "id": 21,
-    "question": "What is the flagship industrial policy of Telangana known for its single-window clearance system, aimed at fast-tracking industrial approvals?",
-    "options": [
-      "TS-iPASS",
-      "TS-Industrial Hub",
-      "Make in Telangana",
-      "Invest Telangana"
-    ],
-    "correctAnswer": "TS-iPASS"
+    "question": "What is the full name of the leader from Andhra Pradesh who supported the Women's Reservation and Delimitation Bills?",
+    "options": ["Nara Lokesh", "Nandamuri Taraka Rama Rao", "Nara Chandrababu Naidu", "Nadendla Bhaskara Rao"],
+    "correctAnswer": "Nara Chandrababu Naidu"
   },
   {
     "id": 22,
-    "question": "Which famous hill shrine in Andhra Pradesh attracts millions of devotees annually, dedicated to Lord Venkateswara?",
-    "options": [
-      "Srisailam Temple",
-      "Simhachalam Temple",
-      "Tirumala Venkateswara Temple",
-      "Kanaka Durga Temple"
-    ],
-    "correctAnswer": "Tirumala Venkateswara Temple"
+    "question": "The 33% reservation for women proposed would apply to both the Lok Sabha and what other legislative bodies at the state level?",
+    "options": ["Gram Panchayats", "State Assemblies", "Municipal Corporations", "District Courts"],
+    "correctAnswer": "State Assemblies"
   },
   {
     "id": 23,
-    "question": "Hyderabad Metro Rail operates across how many fully operational corridors, connecting various parts of the city?",
-    "options": [
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
-    "correctAnswer": "3"
+    "question": "By addressing concerns about delimitation's impact on southern states, N Chandrababu Naidu aimed to convey what message to the region?",
+    "options": ["Their concerns were ignored", "Their interests would be protected and enhanced", "The process would be delayed indefinitely", "They should prepare for reduced influence"],
+    "correctAnswer": "Their interests would be protected and enhanced"
   },
   {
     "id": 24,
-    "question": "In the most recent general elections (Lok Sabha) and state assembly elections held in Andhra Pradesh (2019), which political party emerged as the dominant force, forming the state government?",
-    "options": [
-      "Telugu Desam Party (TDP)",
-      "Yuvajana Sramika Rythu Congress Party (YSRCP)",
-      "Jana Sena Party (JSP)",
-      "Bharatiya Janata Party (BJP)"
-    ],
-    "correctAnswer": "Yuvajana Sramika Rythu Congress Party (YSRCP)"
+    "question": "The legislative process of 'delimitation' is directly linked to which aspect of electoral politics?",
+    "options": ["Voter registration drives", "Political campaign financing", "Constituency demarcation and seat allocation", "Election commission appointments"],
+    "correctAnswer": "Constituency demarcation and seat allocation"
   },
   {
     "id": 25,
-    "question": "In the Telangana Assembly elections held in late 2023, which political party successfully formed the government?",
-    "options": [
-      "Bharat Rashtra Samithi (BRS)",
-      "Indian National Congress (INC)",
-      "Bharatiya Janata Party (BJP)",
-      "All India Majlis-e-Ittehadul Muslimeen (AIMIM)"
-    ],
-    "correctAnswer": "Indian National Congress (INC)"
+    "question": "What was the broad political justification given by N Chandrababu Naidu for supporting the Women's Reservation and Delimitation Bills?",
+    "options": ["To gain immediate political advantage", "To align with international pressure", "Being on the 'right side of history'", "To prevent opposition unity"],
+    "correctAnswer": "Being on the 'right side of history'"
   }
 ]

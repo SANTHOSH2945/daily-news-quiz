@@ -1,152 +1,277 @@
 [
   {
     "id": 1,
-    "question": "Which major city in Telangana is a prominent hub for several Defence Research and Development Organisation (DRDO) facilities?",
-    "options": ["Warangal", "Hyderabad", "Karimnagar", "Nalgonda"],
-    "correctAnswer": "Hyderabad"
+    "question": "What is the primary legislative objective of the Delimitation Bill recently debated in the Indian Parliament, which will impact the electoral map of states like Telangana and Andhra Pradesh?",
+    "options": [
+      "To increase the number of Rajya Sabha seats",
+      "To redraw boundaries for Lok Sabha and State Assembly constituencies",
+      "To reform the judicial appointment process",
+      "To amend the Goods and Services Tax laws"
+    ],
+    "correctAnswer": "To redraw boundaries for Lok Sabha and State Assembly constituencies"
   },
   {
     "id": 2,
-    "question": "Who is the current Union Minister of Defence, whose statements regarding DRDO were recently reported?",
-    "options": ["Nitin Gadkari", "Amit Shah", "Rajnath Singh", "Piyush Goyal"],
-    "correctAnswer": "Rajnath Singh"
+    "question": "The Delimitation Bill primarily aims to redraw boundaries for which legislative bodies in India, directly affecting representation in states such as Telangana and Andhra Pradesh?",
+    "options": [
+      "Only Lok Sabha constituencies",
+      "Only State Assembly constituencies",
+      "Both Lok Sabha and State Assembly constituencies",
+      "Rajya Sabha constituencies"
+    ],
+    "correctAnswer": "Both Lok Sabha and State Assembly constituencies"
   },
   {
     "id": 3,
-    "question": "What is the primary role of the Defence Research and Development Organisation (DRDO) in India?",
-    "options": ["Space exploration", "Agricultural research", "Defence technology development", "Civil infrastructure projects"],
-    "correctAnswer": "Defence technology development"
+    "question": "Under a new delimitation exercise, what is the typical basis for determining the allocation of Lok Sabha seats to states like Telangana and Andhra Pradesh?",
+    "options": [
+      "Geographical area",
+      "Economic output",
+      "Population figures from a specific census",
+      "Number of registered voters"
+    ],
+    "correctAnswer": "Population figures from a specific census"
   },
   {
     "id": 4,
-    "question": "Besides Hyderabad, which other southern Indian city is recognized for a significant presence of DRDO establishments?",
-    "options": ["Chennai", "Bengaluru", "Kochi", "Coimbatore"],
-    "correctAnswer": "Bengaluru"
+    "question": "The Delimitation Commission is usually responsible for what crucial task in India's electoral system, a process vital for fair representation in states like Telangana?",
+    "options": [
+      "Conducting general elections",
+      "Registering political parties",
+      "Redrawing constituency boundaries to ensure equal population representation",
+      "Appointing Chief Election Commissioners"
+    ],
+    "correctAnswer": "Redrawing constituency boundaries to ensure equal population representation"
   },
   {
     "id": 5,
-    "question": "What was the main theme of the Defence Minister's recent remarks concerning the Defence Research and Development Organisation (DRDO)?",
-    "options": ["Expansion of facilities", "Increase in budget", "Change in work culture and mindset", "Recruitment drive"],
-    "correctAnswer": "Change in work culture and mindset"
+    "question": "A key aspect of the ongoing Delimitation Bill discussions involves potentially increasing the number of seats in which legislative body, thereby impacting the political landscape of states like Andhra Pradesh?",
+    "options": [
+      "Rajya Sabha",
+      "State Legislative Councils",
+      "Lok Sabha",
+      "Panchayati Raj Institutions"
+    ],
+    "correctAnswer": "Lok Sabha"
   },
   {
     "id": 6,
-    "question": "Discussions around Delimitation Bills in the Indian Parliament directly impact which aspect of electoral representation for states like Telangana and Andhra Pradesh?",
-    "options": ["State budget allocation", "Number of administrative districts", "Number of Lok Sabha and Assembly constituencies", "Judicial appointments"],
-    "correctAnswer": "Number of Lok Sabha and Assembly constituencies"
+    "question": "The process of delimitation is constitutionally mandated to ensure what principle in democratic representation across all Indian states, including Telangana and Andhra Pradesh?",
+    "options": [
+      "Seniority of MPs",
+      "Equal representation for equal population segments",
+      "Party dominance",
+      "Geographical contiguity only"
+    ],
+    "correctAnswer": "Equal representation for equal population segments"
   },
   {
     "id": 7,
-    "question": "What is the primary objective of a delimitation exercise in India?",
-    "options": ["To reorganize state boundaries", "To redraw electoral boundaries based on population changes", "To determine financial allocations to states", "To appoint election commissioners"],
-    "correctAnswer": "To redraw electoral boundaries based on population changes"
+    "question": "Which constitutional amendment in India is often cited in relation to the freeze on delimitation until a certain year, a decision that affects seat allocation for states like Telangana and Andhra Pradesh?",
+    "options": [
+      "42nd Amendment",
+      "84th Amendment",
+      "101st Amendment",
+      "73rd Amendment"
+    ],
+    "correctAnswer": "84th Amendment"
   },
   {
     "id": 8,
-    "question": "When was the last major delimitation exercise conducted in India that led to a significant redrawing of constituencies?",
-    "options": ["1971", "1991", "2002", "2011"],
+    "question": "When was the last nationwide delimitation exercise completed in India, prior to the current legislative discussions that could redefine constituencies in states like Andhra Pradesh?",
+    "options": [
+      "1991",
+      "2002",
+      "2011",
+      "1976"
+    ],
     "correctAnswer": "2002"
   },
   {
     "id": 9,
-    "question": "How might future Delimitation Bills potentially affect the number of parliamentary seats for states like Andhra Pradesh and Telangana?",
-    "options": ["It could lead to a decrease in seats for faster-growing states", "It could lead to an increase or decrease based on population shifts", "It would only affect state assembly seats, not Lok Sabha", "It guarantees an increase in seats for all southern states"],
-    "correctAnswer": "It could lead to an increase or decrease based on population shifts"
+    "question": "What impact could a new delimitation exercise have on the political representation of populous states like Andhra Pradesh and Telangana in the Lok Sabha?",
+    "options": [
+      "It could decrease their total number of seats",
+      "It could lead to a reallocation and potential increase in their seats based on recent population data",
+      "It would only affect northern states",
+      "It would merge their constituencies with neighboring states"
+    ],
+    "correctAnswer": "It could lead to a reallocation and potential increase in their seats based on recent population data"
   },
   {
     "id": 10,
-    "question": "Which constitutional body is primarily responsible for conducting the delimitation of electoral constituencies in India?",
-    "options": ["Election Commission of India", "NITI Aayog", "Delimitation Commission", "Parliamentary Affairs Committee"],
-    "correctAnswer": "Delimitation Commission"
+    "question": "Who leads the central government's charge in the Lok Sabha debates concerning the Delimitation Bill, a process with implications for every state including Telangana?",
+    "options": [
+      "The Speaker of Lok Sabha",
+      "The Prime Minister",
+      "The Union Home Minister",
+      "The Leader of Opposition"
+    ],
+    "correctAnswer": "The Union Home Minister"
   },
   {
     "id": 11,
-    "question": "Which two national political parties are currently significant players in the political landscape of Telangana, as reflected in recent state elections?",
-    "options": ["CPI and CPM", "BJP and Congress", "NCP and Aam Aadmi Party", "Trinamool Congress and BJD"],
-    "correctAnswer": "BJP and Congress"
+    "question": "The Delimitation Bill aims to update the electoral boundaries based on which demographic data, impacting the distribution of constituencies in states like Andhra Pradesh?",
+    "options": [
+      "Voter registration records",
+      "The latest population census",
+      "Economic survey data",
+      "Employment statistics"
+    ],
+    "correctAnswer": "The latest population census"
   },
   {
     "id": 12,
-    "question": "Following the recent state assembly elections, which political party formed the government in Telangana?",
-    "options": ["Bharat Rashtra Samithi (BRS)", "Bharatiya Janata Party (BJP)", "Indian National Congress (INC)", "All India Majlis-e-Ittehadul Muslimeen (AIMIM)"],
-    "correctAnswer": "Indian National Congress (INC)"
+    "question": "What is the significance of the Lok Sabha vote mentioned in the news regarding the Delimitation Bill for the future electoral framework of Indian states, including Telangana?",
+    "options": [
+      "It establishes a new judicial review mechanism",
+      "It finalizes the geographical boundaries of states",
+      "It determines the new allocation of seats and boundaries for constituencies",
+      "It approves international treaties"
+    ],
+    "correctAnswer": "It determines the new allocation of seats and boundaries for constituencies"
   },
   {
     "id": 13,
-    "question": "What is the current standing of the Indian National Congress (INC) in the legislative assembly of Andhra Pradesh?",
-    "options": ["They are the ruling party", "They are the main opposition party", "They have a marginal presence with few or no seats", "They are in alliance with the ruling party"],
-    "correctAnswer": "They have a marginal presence with few or no seats"
+    "question": "The Delimitation Bill seeks to address disparities in representation that have arisen since which census, affecting the balance of power for states like Andhra Pradesh?",
+    "options": [
+      "1961 Census",
+      "1971 Census",
+      "1981 Census",
+      "1991 Census"
+    ],
+    "correctAnswer": "1971 Census"
   },
   {
     "id": 14,
-    "question": "As of recent political developments, which party primarily functions as the main opposition to the ruling Congress party in Telangana?",
-    "options": ["Telugu Desam Party (TDP)", "Bharatiya Janata Party (BJP)", "Bharat Rashtra Samithi (BRS)", "YSR Congress Party (YSRCP)"],
-    "correctAnswer": "Bharat Rashtra Samithi (BRS)"
+    "question": "In the context of delimitation in India, what does 'freezing' of constituencies imply for the electoral map of states such as Telangana and Andhra Pradesh?",
+    "options": [
+      "Preventing any further elections in those constituencies",
+      "Maintaining the existing number and boundaries of constituencies for a fixed period",
+      "Converting constituencies into reserved seats",
+      "Excluding certain constituencies from national elections"
+    ],
+    "correctAnswer": "Maintaining the existing number and boundaries of constituencies for a fixed period"
   },
   {
     "id": 15,
-    "question": "In national political discourse, as implied by the BJP's attack on Congress, what kind of common allegations are often exchanged between major parties?",
-    "options": ["Accusations of regionalism", "Claims of economic mismanagement or political 'betrayal'", "Debates over foreign policy", "Disputes on environmental policies"],
-    "correctAnswer": "Claims of economic mismanagement or political 'betrayal'"
+    "question": "Which body holds the ultimate authority to pass a Delimitation Bill into law in India, thereby shaping the electoral future of states like Telangana?",
+    "options": [
+      "The Supreme Court",
+      "The Election Commission of India",
+      "The Parliament of India",
+      "The President of India by ordinance"
+    ],
+    "correctAnswer": "The Parliament of India"
   },
   {
     "id": 16,
-    "question": "According to the IMD's recent forecast for the upcoming winter, what is generally predicted for most parts of India, including Telangana and Andhra Pradesh?",
-    "options": ["Significantly colder temperatures", "Normal winter conditions", "Warmer than usual winter temperatures", "Increased snowfall in southern regions"],
-    "correctAnswer": "Warmer than usual winter temperatures"
+    "question": "The Delimitation Bill will ensure that the number of assembly constituencies in states like Telangana are proportionate to what, for fair representation?",
+    "options": [
+      "The state's land area",
+      "The state's urban population",
+      "The state's total population",
+      "The number of registered voters in the state"
+    ],
+    "correctAnswer": "The state's total population"
   },
   {
     "id": 17,
-    "question": "What does the acronym 'IMD' stand for in the context of weather forecasting in India?",
-    "options": ["Indian Meteorological Department", "International Monsoon Division", "India Mapping Data", "Infrastructure Management Directorate"],
-    "correctAnswer": "Indian Meteorological Department"
+    "question": "What is the general implication of the Delimitation Bill for the future electoral map of Indian states, specifically including Andhra Pradesh?",
+    "options": [
+      "A reduction in the number of legislative seats for all states",
+      "No change in the current seat allocation",
+      "A potential realignment and increase in legislative seats based on demographic changes",
+      "Consolidation of smaller states into larger electoral zones"
+    ],
+    "correctAnswer": "A potential realignment and increase in legislative seats based on demographic changes"
   },
   {
     "id": 18,
-    "question": "Which natural phenomenon often brings rainfall to coastal parts of Andhra Pradesh during the retreating monsoon or early winter months?",
-    "options": ["Western Disturbances", "North-East Monsoon", "South-West Monsoon", "Tropical Cyclones"],
-    "correctAnswer": "North-East Monsoon"
+    "question": "How often is delimitation typically undertaken as per the Indian Constitution, though it has been put on hold multiple times, impacting states such as Telangana and Andhra Pradesh?",
+    "options": [
+      "Every 5 years",
+      "Every 10 years after each census",
+      "Every 20 years",
+      "Only when a state requests it"
+    ],
+    "correctAnswer": "Every 10 years after each census"
   },
   {
     "id": 19,
-    "question": "What type of climate typically characterizes the Telangana region during the winter season?",
-    "options": ["Cold and snowy", "Mild and dry", "Hot and humid", "Heavy rainfall"],
-    "correctAnswer": "Mild and dry"
+    "question": "Although the news highlights DMK's defense of the Delimitation Bill for Tamil Nadu's interests, this legislative measure also influences other Southern states like Andhra Pradesh and Telangana by regulating:",
+    "options": [
+      "State-specific economic policies",
+      "The number and boundaries of parliamentary and assembly constituencies",
+      "Inter-state water disputes",
+      "Cultural exchange programs"
+    ],
+    "correctAnswer": "The number and boundaries of parliamentary and assembly constituencies"
   },
   {
     "id": 20,
-    "question": "Which governmental agency is responsible for issuing weather advisories and forecasts specifically for states like Telangana and Andhra Pradesh?",
-    "options": ["National Disaster Response Force (NDRF)", "Geological Survey of India (GSI)", "Indian Meteorological Department (IMD)", "Central Water Commission (CWC)"],
-    "correctAnswer": "Indian Meteorological Department (IMD)"
+    "question": "Which movement, recently recognized by Ficci for sustainable agriculture, champions practices crucial for the agricultural economies of states like Telangana and Andhra Pradesh?",
+    "options": [
+      "Green Revolution 2.0",
+      "Save Soil Movement",
+      "Farm-to-Fork Initiative",
+      "Organic India Campaign"
+    ],
+    "correctAnswer": "Save Soil Movement"
   },
   {
     "id": 21,
-    "question": "The recent Supreme Court decision regarding 'Vande Mataram' primarily concerned its mandatory singing in which specific contexts?",
-    "options": ["Religious ceremonies only", "Private gatherings", "Educational institutions and public functions", "International sporting events"],
-    "correctAnswer": "Educational institutions and public functions"
+    "question": "The 'Save Soil' movement, which received an award for promoting sustainable agriculture, was initiated by which prominent organization, whose principles are relevant to farmers in Andhra Pradesh?",
+    "options": [
+      "Art of Living Foundation",
+      "Ramakrishna Mission",
+      "Isha Foundation",
+      "Sikh Dharma International"
+    ],
+    "correctAnswer": "Isha Foundation"
   },
   {
     "id": 22,
-    "question": "Who is credited with composing India's national song, 'Vande Mataram'?",
-    "options": ["Rabindranath Tagore", "Bankim Chandra Chattopadhyay", "Mahatma Gandhi", "Subhas Chandra Bose"],
-    "correctAnswer": "Bankim Chandra Chattopadhyay"
+    "question": "What kind of award did the 'Save Soil' movement receive from Ficci, recognizing its contribution to a sector vital for states like Telangana and Andhra Pradesh?",
+    "options": [
+      "Environmental Innovation Award",
+      "Sustainable Agriculture Award",
+      "Rural Development Leadership Award",
+      "Climate Change Adaptation Award"
+    ],
+    "correctAnswer": "Sustainable Agriculture Award"
   },
   {
     "id": 23,
-    "question": "In which language was the original version of 'Vande Mataram' written?",
-    "options": ["Hindi", "Bengali", "Sanskrit", "Marathi"],
-    "correctAnswer": "Bengali"
+    "question": "What is the primary goal of the 'Save Soil' movement in the context of agriculture, a critical focus for farming communities in states like Andhra Pradesh and Telangana?",
+    "options": [
+      "To promote organic farming exclusively",
+      "To prevent soil degradation and improve soil health",
+      "To advocate for higher crop prices",
+      "To introduce new irrigation technologies"
+    ],
+    "correctAnswer": "To prevent soil degradation and improve soil health"
   },
   {
     "id": 24,
-    "question": "What is the historical significance of 'Vande Mataram' in India's freedom struggle?",
-    "options": ["It was the official anthem of the East India Company", "It served as a powerful slogan and inspiration for nationalists", "It was a treaty signed with colonial powers", "It was a religious text"],
-    "correctAnswer": "It served as a powerful slogan and inspiration for nationalists"
+    "question": "Why is the 'Save Soil' movement relevant for agricultural states like Andhra Pradesh and Telangana, given their dependence on farming?",
+    "options": [
+      "It focuses solely on crop diversification in these regions",
+      "It addresses the crucial issue of soil health which directly impacts agricultural productivity and livelihoods",
+      "It provides financial subsidies directly to farmers in these states",
+      "It promotes urban farming in major cities only"
+    ],
+    "correctAnswer": "It addresses the crucial issue of soil health which directly impacts agricultural productivity and livelihoods"
   },
   {
     "id": 25,
-    "question": "Which part of the Indian Constitution, concerning Fundamental Duties, could be broadly associated with upholding national symbols like 'Vande Mataram'?",
-    "options": ["Article 21 (Right to Life)", "Article 32 (Right to Constitutional Remedies)", "Article 51A (Fundamental Duties)", "Article 19 (Freedom of Speech)"],
-    "correctAnswer": "Article 51A (Fundamental Duties)"
+    "question": "National political parties like the Congress and BJP, active in Telangana and Andhra Pradesh, engage in Lok Sabha debates on bills like delimitation, thereby influencing:",
+    "options": [
+      "Only international relations of India",
+      "The functioning of local municipalities exclusively",
+      "National policy-making and legislative outcomes that affect all states",
+      "The appointment of state governors"
+    ],
+    "correctAnswer": "National policy-making and legislative outcomes that affect all states"
   }
 ]

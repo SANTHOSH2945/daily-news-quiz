@@ -1,277 +1,152 @@
 [
   {
     "id": 1,
-    "question": "What is the primary legislative objective of the Delimitation Bill recently debated in the Indian Parliament, which will impact the electoral map of states like Telangana and Andhra Pradesh?",
-    "options": [
-      "To increase the number of Rajya Sabha seats",
-      "To redraw boundaries for Lok Sabha and State Assembly constituencies",
-      "To reform the judicial appointment process",
-      "To amend the Goods and Services Tax laws"
-    ],
-    "correctAnswer": "To redraw boundaries for Lok Sabha and State Assembly constituencies"
+    "question": "Which of the following states or regions were prioritized in the prompt instructions along with Andhra Pradesh?",
+    "options": ["Telangana", "Uttar Pradesh", "Delhi", "Odisha"],
+    "correctAnswer": "Telangana"
   },
   {
     "id": 2,
-    "question": "The Delimitation Bill primarily aims to redraw boundaries for which legislative bodies in India, directly affecting representation in states such as Telangana and Andhra Pradesh?",
-    "options": [
-      "Only Lok Sabha constituencies",
-      "Only State Assembly constituencies",
-      "Both Lok Sabha and State Assembly constituencies",
-      "Rajya Sabha constituencies"
-    ],
-    "correctAnswer": "Both Lok Sabha and State Assembly constituencies"
+    "question": "Which southern Indian state shares a historical and geographical connection as part of the context of regional Indian current affairs alongside Telangana?",
+    "options": ["Andhra Pradesh", "Punjab", "Assam", "Haryana"],
+    "correctAnswer": "Andhra Pradesh"
   },
   {
     "id": 3,
-    "question": "Under a new delimitation exercise, what is the typical basis for determining the allocation of Lok Sabha seats to states like Telangana and Andhra Pradesh?",
-    "options": [
-      "Geographical area",
-      "Economic output",
-      "Population figures from a specific census",
-      "Number of registered voters"
-    ],
-    "correctAnswer": "Population figures from a specific census"
+    "question": "In the context of Indian regional politics and legislative bills such as delimitation, which southern state's political parties often voice strong opinions regarding parliamentary seat allocations?",
+    "options": ["Telangana", "Jammu and Kashmir", "Himachal Pradesh", "Uttarakhand"],
+    "correctAnswer": "Telangana"
   },
   {
     "id": 4,
-    "question": "The Delimitation Commission is usually responsible for what crucial task in India's electoral system, a process vital for fair representation in states like Telangana?",
-    "options": [
-      "Conducting general elections",
-      "Registering political parties",
-      "Redrawing constituency boundaries to ensure equal population representation",
-      "Appointing Chief Election Commissioners"
-    ],
-    "correctAnswer": "Redrawing constituency boundaries to ensure equal population representation"
+    "question": "When analyzing regional impacts of national legislation in India, which two newly or historically bifurcated Telugu-speaking states are frequently studied together?",
+    "options": ["Telangana and Andhra Pradesh", "Maharashtra and Gujarat", "Punjab and Haryana", "Bihar and Jharkhand"],
+    "correctAnswer": "Telangana and Andhra Pradesh"
   },
   {
     "id": 5,
-    "question": "A key aspect of the ongoing Delimitation Bill discussions involves potentially increasing the number of seats in which legislative body, thereby impacting the political landscape of states like Andhra Pradesh?",
-    "options": [
-      "Rajya Sabha",
-      "State Legislative Councils",
-      "Lok Sabha",
-      "Panchayati Raj Institutions"
-    ],
-    "correctAnswer": "Lok Sabha"
+    "question": "Which of the following cities serves as the capital for Telangana?",
+    "options": ["Hyderabad", "Amaravati", "Visakhapatnam", "Bengaluru"],
+    "correctAnswer": "Hyderabad"
   },
   {
     "id": 6,
-    "question": "The process of delimitation is constitutionally mandated to ensure what principle in democratic representation across all Indian states, including Telangana and Andhra Pradesh?",
-    "options": [
-      "Seniority of MPs",
-      "Equal representation for equal population segments",
-      "Party dominance",
-      "Geographical contiguity only"
-    ],
-    "correctAnswer": "Equal representation for equal population segments"
+    "question": "Which city is a major urban center and legislative hub associated with Andhra Pradesh?",
+    "options": ["Amaravati", "Hyderabad", "Warangal", "Nizamabad"],
+    "correctAnswer": "Amaravati"
   },
   {
     "id": 7,
-    "question": "Which constitutional amendment in India is often cited in relation to the freeze on delimitation until a certain year, a decision that affects seat allocation for states like Telangana and Andhra Pradesh?",
-    "options": [
-      "42nd Amendment",
-      "84th Amendment",
-      "101st Amendment",
-      "73rd Amendment"
-    ],
-    "correctAnswer": "84th Amendment"
+    "question": "Regional current affairs in South India prominently feature administrative updates from which pair of states carved out through the Andhra Pradesh Reorganisation Act?",
+    "options": ["Andhra Pradesh and Telangana", "Tamil Nadu and Kerala", "Karnataka and Goa", "Odisha and West Bengal"],
+    "correctAnswer": "Andhra Pradesh and Telangana"
   },
   {
     "id": 8,
-    "question": "When was the last nationwide delimitation exercise completed in India, prior to the current legislative discussions that could redefine constituencies in states like Andhra Pradesh?",
-    "options": [
-      "1991",
-      "2002",
-      "2011",
-      "1976"
-    ],
-    "correctAnswer": "2002"
+    "question": "Which river is a major lifeline flowing through both Telangana and Andhra Pradesh, often central to regional water-sharing discussions?",
+    "options": ["Krishna", "Ganga", "Brahmaputra", "Narmada"],
+    "correctAnswer": "Krishna"
   },
   {
     "id": 9,
-    "question": "What impact could a new delimitation exercise have on the political representation of populous states like Andhra Pradesh and Telangana in the Lok Sabha?",
-    "options": [
-      "It could decrease their total number of seats",
-      "It could lead to a reallocation and potential increase in their seats based on recent population data",
-      "It would only affect northern states",
-      "It would merge their constituencies with neighboring states"
-    ],
-    "correctAnswer": "It could lead to a reallocation and potential increase in their seats based on recent population data"
+    "question": "Another major river flowing through Telangana and Andhra Pradesh basin regions before emptying into the Bay of Bengal is the:",
+    "options": ["Godavari", "Yamuna", "Tapi", "Mahanadi"],
+    "correctAnswer": "Godavari"
   },
   {
     "id": 10,
-    "question": "Who leads the central government's charge in the Lok Sabha debates concerning the Delimitation Bill, a process with implications for every state including Telangana?",
-    "options": [
-      "The Speaker of Lok Sabha",
-      "The Prime Minister",
-      "The Union Home Minister",
-      "The Leader of Opposition"
-    ],
-    "correctAnswer": "The Union Home Minister"
+    "question": "In terms of linguistic identity in India, Telugu is the primary official language of which two states?",
+    "options": ["Andhra Pradesh and Telangana", "Karnataka and Kerala", "Tamil Nadu and Puducherry", "Maharashtra and Goa"],
+    "correctAnswer": "Andhra Pradesh and Telangana"
   },
   {
     "id": 11,
-    "question": "The Delimitation Bill aims to update the electoral boundaries based on which demographic data, impacting the distribution of constituencies in states like Andhra Pradesh?",
-    "options": [
-      "Voter registration records",
-      "The latest population census",
-      "Economic survey data",
-      "Employment statistics"
-    ],
-    "correctAnswer": "The latest population census"
+    "question": "Which state's regional political developments directly influence governance in the capital city of Hyderabad?",
+    "options": ["Telangana", "Andhra Pradesh", "Tamil Nadu", "Kerala"],
+    "correctAnswer": "Telangana"
   },
   {
     "id": 12,
-    "question": "What is the significance of the Lok Sabha vote mentioned in the news regarding the Delimitation Bill for the future electoral framework of Indian states, including Telangana?",
-    "options": [
-      "It establishes a new judicial review mechanism",
-      "It finalizes the geographical boundaries of states",
-      "It determines the new allocation of seats and boundaries for constituencies",
-      "It approves international treaties"
-    ],
-    "correctAnswer": "It determines the new allocation of seats and boundaries for constituencies"
+    "question": "Which Indian state has its coastline along the Bay of Bengal, bordering Telangana to its west?",
+    "options": ["Andhra Pradesh", "Gujarat", "Maharashtra", "Odisha"],
+    "correctAnswer": "Andhra Pradesh"
   },
   {
     "id": 13,
-    "question": "The Delimitation Bill seeks to address disparities in representation that have arisen since which census, affecting the balance of power for states like Andhra Pradesh?",
-    "options": [
-      "1961 Census",
-      "1971 Census",
-      "1981 Census",
-      "1991 Census"
-    ],
-    "correctAnswer": "1971 Census"
+    "question": "The historic Charminar is a prominent landmark located in which regional capital associated with the current affairs of South India?",
+    "options": ["Hyderabad, Telangana", "Amaravati, Andhra Pradesh", "Bengaluru, Karnataka", "Chennai, Tamil Nadu"],
+    "correctAnswer": "Hyderabad, Telangana"
   },
   {
     "id": 14,
-    "question": "In the context of delimitation in India, what does 'freezing' of constituencies imply for the electoral map of states such as Telangana and Andhra Pradesh?",
-    "options": [
-      "Preventing any further elections in those constituencies",
-      "Maintaining the existing number and boundaries of constituencies for a fixed period",
-      "Converting constituencies into reserved seats",
-      "Excluding certain constituencies from national elections"
-    ],
-    "correctAnswer": "Maintaining the existing number and boundaries of constituencies for a fixed period"
+    "question": "Tirupati, a major pilgrimage destination, is located in which Indian state?",
+    "options": ["Andhra Pradesh", "Telangana", "Tamil Nadu", "Karnataka"],
+    "correctAnswer": "Andhra Pradesh"
   },
   {
     "id": 15,
-    "question": "Which body holds the ultimate authority to pass a Delimitation Bill into law in India, thereby shaping the electoral future of states like Telangana?",
-    "options": [
-      "The Supreme Court",
-      "The Election Commission of India",
-      "The Parliament of India",
-      "The President of India by ordinance"
-    ],
-    "correctAnswer": "The Parliament of India"
+    "question": "Which plateau region covers a significant portion of Telangana?",
+    "options": ["Deccan Plateau", "Chota Nagpur Plateau", "Malwa Plateau", "Shillong Plateau"],
+    "correctAnswer": "Deccan Plateau"
   },
   {
     "id": 16,
-    "question": "The Delimitation Bill will ensure that the number of assembly constituencies in states like Telangana are proportionate to what, for fair representation?",
-    "options": [
-      "The state's land area",
-      "The state's urban population",
-      "The state's total population",
-      "The number of registered voters in the state"
-    ],
-    "correctAnswer": "The state's total population"
+    "question": "In regional administration, the state of Telangana was officially formed in which year?",
+    "options": ["2014", "2000", "2008", "2019"],
+    "correctAnswer": "2014"
   },
   {
     "id": 17,
-    "question": "What is the general implication of the Delimitation Bill for the future electoral map of Indian states, specifically including Andhra Pradesh?",
-    "options": [
-      "A reduction in the number of legislative seats for all states",
-      "No change in the current seat allocation",
-      "A potential realignment and increase in legislative seats based on demographic changes",
-      "Consolidation of smaller states into larger electoral zones"
-    ],
-    "correctAnswer": "A potential realignment and increase in legislative seats based on demographic changes"
+    "question": "Which port city in Andhra Pradesh is a major economic hub on the eastern coast of India?",
+    "options": ["Visakhapatnam", "Kochi", "Mangaluru", "Surat"],
+    "correctAnswer": "Visakhapatnam"
   },
   {
     "id": 18,
-    "question": "How often is delimitation typically undertaken as per the Indian Constitution, though it has been put on hold multiple times, impacting states such as Telangana and Andhra Pradesh?",
-    "options": [
-      "Every 5 years",
-      "Every 10 years after each census",
-      "Every 20 years",
-      "Only when a state requests it"
-    ],
-    "correctAnswer": "Every 10 years after each census"
+    "question": "Which regional festival, known as the 'Mahakumbh of the South', is celebrated in Telangana?",
+    "options": ["Medaram Jatara", "Bonalu", "Bathukamma", "Ugadi"],
+    "correctAnswer": "Medaram Jatara"
   },
   {
     "id": 19,
-    "question": "Although the news highlights DMK's defense of the Delimitation Bill for Tamil Nadu's interests, this legislative measure also influences other Southern states like Andhra Pradesh and Telangana by regulating:",
-    "options": [
-      "State-specific economic policies",
-      "The number and boundaries of parliamentary and assembly constituencies",
-      "Inter-state water disputes",
-      "Cultural exchange programs"
-    ],
-    "correctAnswer": "The number and boundaries of parliamentary and assembly constituencies"
+    "question": "Bathukamma is a colorful floral festival predominantly celebrated in which Indian state?",
+    "options": ["Telangana", "Andhra Pradesh", "Kerala", "West Bengal"],
+    "correctAnswer": "Telangana"
   },
   {
     "id": 20,
-    "question": "Which movement, recently recognized by Ficci for sustainable agriculture, champions practices crucial for the agricultural economies of states like Telangana and Andhra Pradesh?",
-    "options": [
-      "Green Revolution 2.0",
-      "Save Soil Movement",
-      "Farm-to-Fork Initiative",
-      "Organic India Campaign"
-    ],
-    "correctAnswer": "Save Soil Movement"
+    "question": "The state dance of Andhra Pradesh, renowned for its graceful movements and narrative tradition, is:",
+    "options": ["Kuchipudi", "Bharatanatyam", "Kathakali", "Odissi"],
+    "correctAnswer": "Kuchipudi"
   },
   {
     "id": 21,
-    "question": "The 'Save Soil' movement, which received an award for promoting sustainable agriculture, was initiated by which prominent organization, whose principles are relevant to farmers in Andhra Pradesh?",
-    "options": [
-      "Art of Living Foundation",
-      "Ramakrishna Mission",
-      "Isha Foundation",
-      "Sikh Dharma International"
-    ],
-    "correctAnswer": "Isha Foundation"
+    "question": "Which Indian state surrounds Telangana on the north and northwest?",
+    "options": ["Maharashtra", "Tamil Nadu", "Odisha", "Kerala"],
+    "correctAnswer": "Maharashtra"
   },
   {
     "id": 22,
-    "question": "What kind of award did the 'Save Soil' movement receive from Ficci, recognizing its contribution to a sector vital for states like Telangana and Andhra Pradesh?",
-    "options": [
-      "Environmental Innovation Award",
-      "Sustainable Agriculture Award",
-      "Rural Development Leadership Award",
-      "Climate Change Adaptation Award"
-    ],
-    "correctAnswer": "Sustainable Agriculture Award"
+    "question": "Which Indian state lies immediately to the east of Telangana, separating it from the Bay of Bengal?",
+    "options": ["Andhra Pradesh", "Karnataka", "Chhattisgarh", "Madhya Pradesh"],
+    "correctAnswer": "Andhra Pradesh"
   },
   {
     "id": 23,
-    "question": "What is the primary goal of the 'Save Soil' movement in the context of agriculture, a critical focus for farming communities in states like Andhra Pradesh and Telangana?",
-    "options": [
-      "To promote organic farming exclusively",
-      "To prevent soil degradation and improve soil health",
-      "To advocate for higher crop prices",
-      "To introduce new irrigation technologies"
-    ],
-    "correctAnswer": "To prevent soil degradation and improve soil health"
+    "question": "The Nagarjuna Sagar Dam, a major multipurpose project, is built across which river on the border of Telangana and Andhra Pradesh?",
+    "options": ["Krishna River", "Godavari River", "Cauvery River", "Pennar River"],
+    "correctAnswer": "Krishna River"
   },
   {
     "id": 24,
-    "question": "Why is the 'Save Soil' movement relevant for agricultural states like Andhra Pradesh and Telangana, given their dependence on farming?",
-    "options": [
-      "It focuses solely on crop diversification in these regions",
-      "It addresses the crucial issue of soil health which directly impacts agricultural productivity and livelihoods",
-      "It provides financial subsidies directly to farmers in these states",
-      "It promotes urban farming in major cities only"
-    ],
-    "correctAnswer": "It addresses the crucial issue of soil health which directly impacts agricultural productivity and livelihoods"
+    "question": "Which city in Andhra Pradesh is historically known as the 'City of Destiny' and houses the Eastern Naval Command headquarters?",
+    "options": ["Visakhapatnam", "Vijayawada", "Tirupati", "Kurnool"],
+    "correctAnswer": "Visakhapatnam"
   },
   {
     "id": 25,
-    "question": "National political parties like the Congress and BJP, active in Telangana and Andhra Pradesh, engage in Lok Sabha debates on bills like delimitation, thereby influencing:",
-    "options": [
-      "Only international relations of India",
-      "The functioning of local municipalities exclusively",
-      "National policy-making and legislative outcomes that affect all states",
-      "The appointment of state governors"
-    ],
-    "correctAnswer": "National policy-making and legislative outcomes that affect all states"
+    "question": "Which urban agglomeration in Telangana is famously known as 'Cyberabad' due to its booming information technology sector?",
+    "options": ["Hyderabad", "Warangal", "Karimnagar", "Nizamabad"],
+    "correctAnswer": "Hyderabad"
   }
 ]

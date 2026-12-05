@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "id": 1,
+    "question": "Which political leader referred to December 6 as a 'black day' and appealed for peace and remembrance on the anniversary of the Babri Masjid demolition?",
+    "options": ["Asaduddin Owaisi", "Udhayanidhi Stalin", "Kirti Azad", "Anil Yadav"],
+    "correctAnswer": "Asaduddin Owaisi"
+  },
+  {
+    "id": 2,
+    "question": "According to Asaduddin Owaisi's statement regarding the Babri Masjid demolition anniversary, what did he encourage people to do instead of protesting?",
+    "options": ["Hold political rallies", "Spiritual reflection and fasting", "Organize a march", "Boycott local businesses"],
+    "correctAnswer": "Spiritual reflection and fasting"
+  },
+  {
+    "id": 3,
+    "question": "On which anniversary of the Babri Masjid demolition did AIMIM chief Asaduddin Owaisi issue his appeal for peace?",
+    "options": ["25th", "30th", "34th", "40th"],
+    "correctAnswer": "34th"
+  },
+  {
+    "id": 4,
+    "question": "Which political figure criticized past governments for failing to uphold constitutional protections for the Babri Masjid?",
+    "options": ["Rajnath Singh", "Asaduddin Owaisi", "Sachin Pilot", "Anil Yadav"],
+    "correctAnswer": "Asaduddin Owaisi"
+  },
+  {
+    "id": 5,
+    "question": "Asaduddin Owaisi is the prominent leader representing which political party based primarily in Hyderabad?",
+    "options": ["DMK", "AIMIM", "TMC", "AAP"],
+    "correctAnswer": "AIMIM"
+  },
+  {
+    "id": 6,
+    "question": "Udhayanidhi Stalin criticized the opposition regarding which specific legislative matter concerning parliamentary representation?",
+    "options": ["Delimitation Bill", "Women's Reservation Bill", "Uniform Civil Code", "Waqf Amendment Bill"],
+    "correctAnswer": "Delimitation Bill"
+  },
+  {
+    "id": 7,
+    "question": "What percentage of Lok Sabha representation did Udhayanidhi Stalin affirm the DMK is committed to maintaining for Tamil Nadu?",
+    "options": ["5.12 per cent", "6.50 per cent", "7.18 per cent", "10.00 per cent"],
+    "correctAnswer": "7.18 per cent"
+  },
+  {
+    "id": 8,
+    "question": "Prime Minister Narendra Modi was scheduled to visit and offer prayers at a prominent temple in which historic city amidst the Deepathoon row?",
+    "options": ["Madurai", "Varanasi", "Tirupati", "Ayodhya"],
+    "correctAnswer": "Madurai"
+  },
+  {
+    "id": 9,
+    "question": "Congress leader Anil Yadav made statements regarding the 33% quota and mentioned women MPs such as Kangana Ranaut and which other prominent leader?",
+    "options": ["Smriti Irani", "Mamta Banerjee", "Kavitha Kalvakuntla", "Mahua Moitra"],
+    "correctAnswer": "Smriti Irani"
+  },
+  {
+    "id": 10,
+    "question": "Which political party's suspended MP stated that the party was free to cancel his membership for cross-voting?",
+    "options": ["AAP", "Congress", "DMK", "TMC"],
+    "correctAnswer": "AAP"
+  },
+  {
+    "id": 11,
+    "question": "TMC MP Kirti Azad responded to a warning from party leader Mamata Banerjee regarding which issue?",
+    "options": ["Delimitation vote", "Panchayat elections", "Quantum labs curriculum", "Industrial policy"],
+    "correctAnswer": "Delimitation vote"
+  },
+  {
+    "id": 12,
+    "question": "By how much did the Central government increase the number of quantum labs to address curriculum and skill gaps?",
+    "options": ["Doubled to 46", "Tripled to 60", "Increased to 30", "Doubled to 100"],
+    "correctAnswer": "Doubled to 46"
+  },
+  {
+    "id": 13,
+    "question": "Sachin Pilot advised party workers not to get complacent following a panchayat poll victory in which state?",
+    "options": ["Rajasthan", "Madhya Pradesh", "Chhattisgarh", "Punjab"],
+    "correctAnswer": "Rajasthan"
+  },
+  {
+    "id": 14,
+    "question": "Defence Minister Rajnath Singh used which title while stating that Russia and Ukraine look to India for peace?",
+    "options": ["Vishwa Bandhu", "Vishwa Guru", "Shanti Doot", "Bharat Ratna"],
+    "correctAnswer": "Vishwa Bandhu"
+  },
+  {
+    "id": 15,
+    "question": "Due to workforce shortages and labor crunches driven by war and population decline, which country's leadership has looked to India to plug its workforce gap?",
+    "options": ["Russia", "Ukraine", "Germany", "United Kingdom"],
+    "correctAnswer": "Russia"
+  },
+  {
+    "id": 16,
+    "question": "In which city is the headquarters of the All India Majlis-e-Ittehadul Muslimeen (AIMIM), headed by Asaduddin Owaisi, primarily based?",
+    "options": ["Hyderabad", "Chennai", "Kolkata", "Bengaluru"],
+    "correctAnswer": "Hyderabad"
+  },
+  {
+    "id": 17,
+    "question": "Which regional party leader strongly criticized the Congress over the delimitation vote and dismissed alliance rumors concerning the BJP and Congress?",
+    "options": ["Udhayanidhi Stalin", "Asaduddin Owaisi", "Mamata Banerjee", "Chandrababu Naidu"],
+    "correctAnswer": "Udhayanidhi Stalin"
+  },
+  {
+    "id": 18,
+    "question": "What was the core reason behind Russia turning towards India to keep its economy and workforce alive, according to recent reports?",
+    "options": ["Labor crunch due to war and population decline", "Trade agreements on renewable energy", "Agricultural export partnerships", "IT sector outsourcing"],
+    "correctAnswer": "Labor crunch due to war and population decline"
+  },
+  {
+    "id": 19,
+    "question": "Which Union Minister remarked that both Russia and Ukraine look up to India as 'Vishwa Bandhu' for achieving peace?",
+    "options": ["Rajnath Singh", "Amit Shah", "S. Jaishankar", "Narendra Modi"],
+    "correctAnswer": "Rajnath Singh"
+  },
+  {
+    "id": 20,
+    "question": "What was the primary objective of the Central government's move to double quantum labs to 46?",
+    "options": ["To fill curriculum and skill gaps", "To boost military defense capabilities", "To increase agricultural yields", "To expand rural electrification"],
+    "correctAnswer": "To fill curriculum and skill gaps"
+  },
+  {
+    "id": 21,
+    "question": "Who among the following leaders commented that the 33% quota would not help OBC women in the context of parliamentary representation?",
+    "options": ["Anil Yadav", "Sachin Pilot", "Kirti Azad", "Udhayanidhi Stalin"],
+    "correctAnswer": "Anil Yadav"
+  },
+  {
+    "id": 22,
+    "question": "Which political party leader warned party members regarding the delimitation vote, prompting a response from MP Kirti Azad?",
+    "options": ["Mamata Banerjee", "Udhayanidhi Stalin", "Arvind Kejriwal", "Asaduddin Owaisi"],
+    "correctAnswer": "Mamata Banerjee"
+  },
+  {
+    "id": 23,
+    "question": "Which of the following leaders firmly stated 'Cannot betray Didi' in response to warnings regarding the delimitation vote?",
+    "options": ["Kirti Azad", "Anil Yadav", "Sachin Pilot", "Udhayanidhi Stalin"],
+    "correctAnswer": "Kirti Azad"
+  },
+  {
+    "id": 24,
+    "question": "Which temple city in Tamil Nadu was set to be visited by PM Modi amidst the Deepathoon controversy?",
+    "options": ["Madurai", "Thanjavur", "Kanchipuram", "Rameswaram"],
+    "correctAnswer": "Madurai"
+  },
+  {
+    "id": 25,
+    "question": "Asaduddin Owaisi represents which parliamentary constituency in the Lok Sabha?",
+    "options": ["Hyderabad", "Secunderabad", "Chennai Central", "Kolkata Dakshin"],
+    "correctAnswer": "Hyderabad"
+  }
+]

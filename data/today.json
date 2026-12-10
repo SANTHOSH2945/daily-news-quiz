@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "id": 1,
+    "question": "Which state recently issued a public health advisory and heightened surveillance in districts bordering Telangana due to Nipah virus infections?",
+    "options": ["Maharashtra", "Karnataka", "Andhra Pradesh", "Tamil Nadu"],
+    "correctAnswer": "Karnataka"
+  },
+  {
+    "id": 2,
+    "question": "How many districts bordering Telangana did Karnataka focus on for heightened surveillance regarding Nipah virus cases?",
+    "options": ["Three", "Four", "Five", "Six"],
+    "correctAnswer": "Five"
+  },
+  {
+    "id": 3,
+    "question": "What specific medical conditions are health officials in Karnataka focusing on during surveillance near the Telangana border?",
+    "options": ["Fever and Acute Encephalitis Syndrome", "Dengue and Malaria", "Respiratory failure and Asthma", "Gastrointestinal infections"],
+    "correctAnswer": "Fever and Acute Encephalitis Syndrome"
+  },
+  {
+    "id": 4,
+    "question": "Recent Nipah virus infections that prompted a Karnataka health advisory originated in which state?",
+    "options": ["Kerala", "Telangana", "Goa", "Andhra Pradesh"],
+    "correctAnswer": "Telangana"
+  },
+  {
+    "id": 5,
+    "question": "What preventive measure did the Karnataka health department emphasize to mitigate Nipah virus infection risks from Telangana?",
+    "options": ["Avoiding contaminated fruits and maintaining hygiene", "Mandatory vaccination", "Complete border lockdown", "Quarantine for all travelers"],
+    "correctAnswer": "Avoiding contaminated fruits and maintaining hygiene"
+  },
+  {
+    "id": 6,
+    "question": "Which political party recently had a petition in the Supreme Court seeking the disqualification of 7 Rajya Sabha MPs?",
+    "options": ["AAP", "BJP", "Congress", "BRS"],
+    "correctAnswer": "AAP"
+  },
+  {
+    "id": 7,
+    "question": "The Supreme Court recently fined a man Rs 10 lakh for remarks directed against judges regarding an order on which animals?",
+    "options": ["Cows", "Stray dogs", "Monkeys", "Leopards"],
+    "correctAnswer": "Stray dogs"
+  },
+  {
+    "id": 8,
+    "question": "The Indian government introduced a new law to void a Supreme Court ruling concerning the deputation of which forces?",
+    "options": ["CAPF", "Indian Army", "State Police", "NSG"],
+    "correctAnswer": "CAPF"
+  },
+  {
+    "id": 9,
+    "question": "Which state was slammed by a Supreme Court judge for derailed probes into 52 encounter killings?",
+    "options": ["Assam", "Manipur", "Punjab", "Uttar Pradesh"],
+    "correctAnswer": "Assam"
+  },
+  {
+    "id": 10,
+    "question": "An 'elitist' jibe over opposition to a flyover in which city drew fire from green activists?",
+    "options": ["Srinagar", "Shimla", "Dehradun", "Leh"],
+    "correctAnswer": "Srinagar"
+  },
+  {
+    "id": 11,
+    "question": "Who was recently named India's new foreign secretary, known as an old Russia hand who steered ties through the Ukraine war?",
+    "options": ["Vinay Kwatra", "An old Russia hand", "Subrahmanyam Jaishankar", "Vikram Misri"],
+    "correctAnswer": "An old Russia hand"
+  },
+  {
+    "id": 12,
+    "question": "The wife of which activist recently cried vendetta over a GST evasion notice termed as 'false narratives'?",
+    "options": ["Sonam Wangchuk", "Anna Hazare", "Medha Patkar", "Sandeep Pandey"],
+    "correctAnswer": "Sonam Wangchuk"
+  },
+  {
+    "id": 13,
+    "question": "A migrant was recently detained near the international border over suspected links to which country?",
+    "options": ["Pakistan", "China", "Bangladesh", "Myanmar"],
+    "correctAnswer": "Pakistan"
+  },
+  {
+    "id": 14,
+    "question": "An Indian envoy recently expressed 99% certainty regarding a trade deal during the upcoming Prime Minister's visit to which country?",
+    "options": ["Canada", "USA", "Australia", "UK"],
+    "correctAnswer": "Canada"
+  },
+  {
+    "id": 15,
+    "question": "Medical facilities in Karnataka have been instructed to prepare for potential patients and ensure adequate medical supplies due to the threat of which virus?",
+    "options": ["Nipah virus", "Zika virus", "Ebola virus", "H1N1 virus"],
+    "correctAnswer": "Nipah virus"
+  },
+  {
+    "id": 16,
+    "question": "Public health advisories regarding Nipah virus in Karnataka urge the public not to do what?",
+    "options": ["Panic", "Travel", "Eat meat", "Drink tap water"],
+    "correctAnswer": "Panic"
+  },
+  {
+    "id": 17,
+    "question": "The Supreme Court sought an update on a petition filed by AAP regarding how many Rajya Sabha MPs?",
+    "options": ["5", "7", "10", "12"],
+    "correctAnswer": "7"
+  },
+  {
+    "id": 18,
+    "question": "The Supreme Court fine of Rs 10 lakh was imposed for remarks against judges who passed an order concerning what issue?",
+    "options": ["Stray dogs", "Stray cattle", "Noise pollution", "Illegal constructions"],
+    "correctAnswer": "Stray dogs"
+  },
+  {
+    "id": 19,
+    "question": "The Government of India passed a new law to void a Supreme Court ruling on what specific service matter?",
+    "options": ["CAPF deputation", "Judicial transfers", "IAS cadre allotment", "Defense pensions"],
+    "correctAnswer": "CAPF deputation"
+  },
+  {
+    "id": 20,
+    "question": "Green activists recently criticized Omar Abdullah's 'elitist' jibe regarding a proposed flyover in a major northern city. Which city is it?",
+    "options": ["Srinagar", "Jammu", "Leh", "Chandigarh"],
+    "correctAnswer": "Srinagar"
+  },
+  {
+    "id": 21,
+    "question": "Which health department issued preventive guidelines due to Nipah virus infections originating from neighboring Telangana?",
+    "options": ["Karnataka health department", "Maharashtra health department", "Andhra Pradesh health department", "Kerala health department"],
+    "correctAnswer": "Karnataka health department"
+  },
+  {
+    "id": 22,
+    "question": "How many districts of Karnataka share borders and are under heightened surveillance due to the Nipah virus alert from Telangana?",
+    "options": ["Five", "Three", "Seven", "Nine"],
+    "correctAnswer": "Five"
+  },
+  {
+    "id": 23,
+    "question": "In the context of the recent Nipah virus alert, what condition alongside fever are Karnataka authorities closely monitoring?",
+    "options": ["Acute Encephalitis Syndrome", "Severe Acute Respiratory Syndrome", "Japanese Encephalitis", "Hand, Foot and Mouth Disease"],
+    "correctAnswer": "Acute Encephalitis Syndrome"
+  },
+  {
+    "id": 24,
+    "question": "Which country's trade deal is anticipated with '99% certainty' during the Indian Prime Minister's visit, according to the Indian Envoy?",
+    "options": ["Canada", "Russia", "Japan", "Germany"],
+    "correctAnswer": "Canada"
+  },
+  {
+    "id": 25,
+    "question": "Sonam Wangchuk's wife recently alleged a vendetta involving what type of regulatory notice?",
+    "options": ["GST evasion notice", "Income tax raid", "FEMA violation notice", "Customs duty penalty"],
+    "correctAnswer": "GST evasion notice"
+  }
+]

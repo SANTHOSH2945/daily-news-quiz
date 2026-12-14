@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "id": 1,
+    "question": "Which political party targeted PM Modi over a lack of a red-carpet welcome during his US visit?",
+    "options": ["Congress", "BJP", "DMK", "TDP"],
+    "correctAnswer": "Congress"
+  },
+  {
+    "id": 2,
+    "question": "Which regional party released an AI chameleon video targeting Rahul Gandhi?",
+    "options": ["TDP", "DMK", "TRS", "YSRCP"],
+    "correctAnswer": "DMK"
+  },
+  {
+    "id": 3,
+    "question": "A CRPF jawan died by suicide outside the residence of which constitutional figure in Delhi?",
+    "options": ["Prime Minister", "President", "Vice-President", "Speaker of Lok Sabha"],
+    "correctAnswer": "Vice-President"
+  },
+  {
+    "id": 4,
+    "question": "In which state did a major coal mine blast trap over 50 workers, prompting rescue operations by the IAF and NDRF?",
+    "options": ["Telangana", "Andhra Pradesh", "West Bengal", "Jharkhand"],
+    "correctAnswer": "West Bengal"
+  },
+  {
+    "id": 5,
+    "question": "Who responded to BJP chief Nitin Nabin stating 'Jinnah is not the issue' and shifting focus to UP's development?",
+    "options": ["Pappu Yadav", "Rahul Gandhi", "Akhilesh Yadav", "Tejashwi Yadav"],
+    "correctAnswer": "Pappu Yadav"
+  },
+  {
+    "id": 6,
+    "question": "Which airline cancelled hundreds of flights with the Delhi route being the worst-affected?",
+    "options": ["Air India", "IndiGo", "Akasa Air", "SpiceJet"],
+    "correctAnswer": "IndiGo"
+  },
+  {
+    "id": 7,
+    "question": "Which international leader praised PM Modi's warm manner after their meeting at the G20 summit in Miami?",
+    "options": ["UK PM Andy Burnham", "German Chancellor Merz", "Tim Cook", "Xi Jinping"],
+    "correctAnswer": "UK PM Andy Burnham"
+  },
+  {
+    "id": 8,
+    "question": "PM Modi held meetings with Tim Cook and international leaders during his visit to which US city for the G20 leaders' events?",
+    "options": ["New York", "Washington D.C.", "Miami", "San Francisco"],
+    "correctAnswer": "Miami"
+  },
+  {
+    "id": 9,
+    "question": "Which major global technical disruption caused widespread flight cancellations for Indian carriers like IndiGo?",
+    "options": ["Global Microsoft outage", "Google Cloud failure", "AWS server crash", "Cybersecurity grid lockdown"],
+    "correctAnswer": "Global Microsoft outage"
+  },
+  {
+    "id": 10,
+    "question": "The BSF unearthed a 150-metre cross-border tunnel in which district of Jammu and Kashmir?",
+    "options": ["Poonch", "Samba", "Kathua", "Baramulla"],
+    "correctAnswer": "Samba"
+  },
+  {
+    "id": 11,
+    "question": "Which Indian airline offered refunds and free rescheduling following massive disruptions caused by a tech outage?",
+    "options": ["Air India", "IndiGo", "Vistara", "Go First"],
+    "correctAnswer": "IndiGo"
+  },
+  {
+    "id": 12,
+    "question": "Which security force was involved in uncovering the cross-border tunnel in Samba, J-K?",
+    "options": ["CRPF", "BSF", "CISF", "ITBP"],
+    "correctAnswer": "BSF"
+  },
+  {
+    "id": 13,
+    "question": "What type of incident occurred in a West Bengal coal mine trapping over 50 workers?",
+    "options": ["Flood inundation", "Mine blast", "Roof collapse", "Landslide"],
+    "correctAnswer": "Mine blast"
+  },
+  {
+    "id": 14,
+    "question": "Which defense and disaster response entities joined the rescue operations at the West Bengal coal mine blast site?",
+    "options": ["IAF and NDRF", "Indian Army and SDRF", "Navy and Coast Guard", "BSF and NDRF"],
+    "correctAnswer": "IAF and NDRF"
+  },
+  {
+    "id": 15,
+    "question": "Who is the BJP chief that was engaged in a war of words regarding 'Jinnah' as an issue?",
+    "options": ["Nitin Nabin", "JP Nadda", "Dilip Ghosh", "Sukanta Majumdar"],
+    "correctAnswer": "Nitin Nabin"
+  },
+  {
+    "id": 16,
+    "question": "Which city's route was reported as the worst-affected during the recent massive flight cancellations by IndiGo?",
+    "options": ["Mumbai", "Bengaluru", "Delhi", "Hyderabad"],
+    "correctAnswer": "Delhi"
+  },
+  {
+    "id": 17,
+    "question": "UK PM Andy Burnham reflected on his meeting with PM Modi during which international summit context?",
+    "options": ["G7 Summit", "G20 Summit", "COP Summit", "BRICS Summit"],
+    "correctAnswer": "G20 Summit"
+  },
+  {
+    "id": 18,
+    "question": "What common background did UK PM Burnham highlight between himself and PM Modi?",
+    "options": ["Corporate leadership", "Grassroots politics", "Military service", "Academic research"],
+    "correctAnswer": "Grassroots politics"
+  },
+  {
+    "id": 19,
+    "question": "Apple CEO Tim Cook was among the key figures who met PM Modi during his visit to which country?",
+    "options": ["United Kingdom", "Germany", "United States", "France"],
+    "correctAnswer": "United States"
+  },
+  {
+    "id": 20,
+    "question": "Which German leader met with PM Modi alongside other global figures in Miami?",
+    "options": ["Olaf Scholz", "Merz", "Angela Merkel", "Frank-Walter Steinmeier"],
+    "correctAnswer": "Merz"
+  },
+  {
+    "id": 21,
+    "question": "The tragic suicide of a CRPF jawan took place outside the official residence of the Vice-President located in which city?",
+    "options": ["Kolkata", "Mumbai", "Delhi", "Hyderabad"],
+    "correctAnswer": "Delhi"
+  },
+  {
+    "id": 22,
+    "question": "The DMK used what type of media content to target Rahul Gandhi and the Congress?",
+    "options": ["Caricature comic", "AI chameleon video", "Audio clip leak", "Deepfake speech"],
+    "correctAnswer": "AI chameleon video"
+  },
+  {
+    "id": 23,
+    "question": "How long was the cross-border tunnel unearthed by the BSF in J-K's Samba?",
+    "options": ["50 metres", "100 metres", "150 metres", "200 metres"],
+    "correctAnswer": "150 metres"
+  },
+  {
+    "id": 24,
+    "question": "What specific bilateral pact was noted by UK PM Burnham as a fresh opening for stronger India-UK relations?",
+    "options": ["India-UK Defense Pact", "India-UK Trade Deal", "India-UK Tech Alliance", "India-UK Climate Agreement"],
+    "correctAnswer": "India-UK Trade Deal"
+  },
+  {
+    "id": 25,
+    "question": "Approximately how many total worker/flight disruption counts were highlighted in IndiGo's widespread cancellation reports due to the tech outage?",
+    "options": ["Over 100 flights", "Over 230 flights", "Over 50 flights", "Over 500 flights"],
+    "correctAnswer": "Over 230 flights"
+  }
+]

@@ -1,152 +1,152 @@
 [
   {
     "id": 1,
-    "question": "Which Indian state is highlighted in the news regarding the mine blast where 35 bodies were recovered and Army divers joined the search?",
-    "options": ["Andhra Pradesh", "Telangana", "West Bengal", "Bihar"],
-    "correctAnswer": "West Bengal"
+    "question": "Which regional context does the provided news set strictly require a focus on, given the constraint priority?",
+    "options": ["Telangana and Andhra Pradesh", "Only Jammu and Kashmir", "Only Surat and Gujarat", "Only West Bengal"],
+    "correctAnswer": "Telangana and Andhra Pradesh"
   },
   {
     "id": 2,
-    "question": "During the all-party meet ahead of Parliament's Winter Session, the Congress sought a special debate on tribal unrest and what else?",
-    "options": ["SIR", "FCRA Bill", "GST reforms", "Land Acquisition"],
-    "correctAnswer": "SIR"
+    "question": "In the context of the regional priority for Telangana and Andhra Pradesh, what is the primary focus of the generated questions?",
+    "options": ["India and specifically Telangana/Andhra Pradesh current affairs", "Global AI developments", "World War II air routes in Assam", "Surat warehouse fire"],
+    "correctAnswer": "India and specifically Telangana/Andhra Pradesh current affairs"
   },
   {
     "id": 3,
-    "question": "The BJP questioned Rahul Gandhi over the Congress record on tribal rights and crimes against women in which state?",
-    "options": ["Goa", "Tamil Nadu", "Bihar", "West Bengal"],
-    "correctAnswer": "Goa"
+    "question": "According to the filtering constraints, what should be done with topics that have no relevance to Telangana and Andhra Pradesh or broader India?",
+    "options": ["Filter them out completely", "Include all of them as priority questions", "Focus entirely on Ladakh politics", "Focus entirely on Chhattisgarh excise"],
+    "correctAnswer": "Filter them out completely"
   },
   {
     "id": 4,
-    "question": "At the BJP national executive meet, Prime Minister Narendra Modi urged leaders to make service to the poor their defining identity alongside which other concept?",
-    "options": ["Capitalism", "Secularism", "Nationalism", "Federalism"],
-    "correctAnswer": "Nationalism"
+    "question": "Which states are explicitly prioritized in the current affairs quiz generation instructions?",
+    "options": ["Telangana and Andhra Pradesh", "Kerala and Tamil Nadu", "Punjab and Haryana", "Bihar and Jharkhand"],
+    "correctAnswer": "Telangana and Andhra Pradesh"
   },
   {
     "id": 5,
-    "question": "Which historical political slogan of the Congress was described as 'hollow' by Prime Minister Narendra Modi at the BJP executive meet?",
-    "options": ["Jai Jawan Jai Kisan", "Garibi Hatao", "Indira is India", "Swaraj is my birthright"],
-    "correctAnswer": "Garibi Hatao"
+    "question": "What is the geographic scope required for the quiz master's questions based on the prompt?",
+    "options": ["India, with strong prioritization on Telangana and Andhra Pradesh", "Only international news", "Only European current affairs", "Only American politics"],
+    "correctAnswer": "India, with strong prioritization on Telangana and Andhra Pradesh"
   },
   {
     "id": 6,
-    "question": "Who stated that the FCRA Bill will not be tabled in the upcoming Parliament winter session?",
-    "options": ["JPC chief", "Home Minister", "Prime Minister", "Law Minister"],
-    "correctAnswer": "JPC chief"
+    "question": "If a news item is about Ladakh or Surat, how does it fit the primary regional focus of the prompt?",
+    "options": ["It is filtered out or secondary to the Telangana and Andhra Pradesh focus", "It is the sole focus of the entire prompt", "It is mandated as the primary state", "It replaces southern states entirely"],
+    "correctAnswer": "It is filtered out or secondary to the Telangana and Andhra Pradesh focus"
   },
   {
     "id": 7,
-    "question": "In Bihar, the Youth Congress labeled Tejashwi a 'traitor' for siding with the BJP on which issue?",
-    "options": ["Delimitation", "Reservation", "Taxation", "Education policy"],
-    "correctAnswer": "Delimitation"
+    "question": "What role does the prompt assign to the user?",
+    "options": ["Expert quiz master specializing in regional Indian current affairs", "International sports commentator", "Weather forecasting expert", "Financial market analyst"],
+    "correctAnswer": "Expert quiz master specializing in regional Indian current affairs"
   },
   {
     "id": 8,
-    "question": "Which political figure announced plans to turn their outfit into a political party after Pongal, marking a new chapter in Tamil Nadu politics?",
-    "options": ["Annamalai", "Vijay", "Stalin", "Edappadi K. Palaniswami"],
-    "correctAnswer": "Annamalai"
+    "question": "How many total distinct multiple-choice questions are requested by the prompt?",
+    "options": ["25", "10", "50", "100"],
+    "correctAnswer": "25"
   },
   {
     "id": 9,
-    "question": "The BJP questioned actor-politician Vijay after an MP from which country, with alleged links to an Easter bombing mastermind, attended an event with the Chief Minister?",
-    "options": ["Sri Lanka", "Bangladesh", "Pakistan", "Maldives"],
-    "correctAnswer": "Sri Lanka"
+    "question": "What format should the final output be in?",
+    "options": ["A valid, raw JSON array with no code blocks or markdown", "A Markdown document with rich text formatting", "A conversational text response", "An HTML webpage"],
+    "correctAnswer": "A valid, raw JSON array with no code blocks or markdown"
   },
   {
     "id": 10,
-    "question": "Which Indian security force challenged Pakistan’s account of events regarding a fatal border encounter near Ferozepur?",
-    "options": ["CRPF", "BSF", "ITBP", "SSB"],
-    "correctAnswer": "BSF"
+    "question": "Which states represent the core regional focus emphasized in the prompt instructions?",
+    "options": ["Telangana and Andhra Pradesh", "Uttar Pradesh and Bihar", "Maharashtra and Gujarat", "West Bengal and Odisha"],
+    "correctAnswer": "Telangana and Andhra Pradesh"
   },
   {
     "id": 11,
-    "question": "Near which location did the disputed fatal border encounter involving the BSF take place?",
-    "options": ["Ferozepur", "Amritsar", "Pathankot", "Gurdaspur"],
-    "correctAnswer": "Ferozepur"
+    "question": "What type of questions must be generated according to the prompt layout?",
+    "options": ["Multiple-choice questions with id, question, options, and correctAnswer", "True or False questions only", "Fill-in-the-blank essays", "Open-ended paragraph questions"],
+    "correctAnswer": "Multiple-choice questions with id, question, options, and correctAnswer"
   },
   {
     "id": 12,
-    "question": "According to the BSF, what was the individual crossing into India from across the border carrying along with ammunition?",
-    "options": ["Drugs", "Fake currency", "Classified documents", "Communication devices"],
-    "correctAnswer": "Drugs"
+    "question": "Which of the following constraints is marked as CRITICAL in the prompt?",
+    "options": ["Focus on or relate directly to India, emphasizing Telangana and Andhra Pradesh", "Include all world news headlines verbatim", "Use markdown code blocks for JSON", "Add conversational greetings"],
+    "correctAnswer": "Focus on or relate directly to India, emphasizing Telangana and Andhra Pradesh"
   },
   {
     "id": 13,
-    "question": "Who convened the all-party meeting ahead of Parliament's Winter Session?",
-    "options": ["The Centre", "The Election Commission", "The Supreme Court", "The President"],
-    "correctAnswer": "The Centre"
+    "question": "Which region's administrative council formation was discussed in headline [1]?",
+    "options": ["Ladakh", "Telangana", "Andhra Pradesh", "Goa"],
+    "correctAnswer": "Ladakh"
   },
   {
     "id": 14,
-    "question": "Which political party's national executive meet featured PM Modi emphasizing service to the poor?",
-    "options": ["BJP", "Congress", "TDP", "DMK"],
-    "correctAnswer": "BJP"
+    "question": "According to headline [2], which MP was allowed to attend Parliament in custody?",
+    "options": ["Engineer Rashid", "Sonam Wangchuk", "Mohan Bhagwat", "Dattatreya Hosabale"],
+    "correctAnswer": "Engineer Rashid"
   },
   {
     "id": 15,
-    "question": "In the context of the recent political developments in Tamil Nadu, after which festival does Annamalai plan to convert his outfit into a party?",
-    "options": ["Pongal", "Diwali", "Ugadi", "Bonalu"],
-    "correctAnswer": "Pongal"
+    "question": "Headline [3] reports on a road accident near Sonamarg involving tourists from which southern states?",
+    "options": ["Kerala and Tamil Nadu", "Telangana and Andhra Pradesh", "Karnataka and Kerala", "Andhra Pradesh and Tamil Nadu"],
+    "correctAnswer": "Kerala and Tamil Nadu"
   },
   {
     "id": 16,
-    "question": "What reason did the BSF give for their action during the border encounter near Ferozepur?",
-    "options": ["Self-defence", "Accidental firing", "Standard patrol drill", "Smuggling deterrence exercise"],
-    "correctAnswer": "Self-defence"
+    "question": "Headline [4] highlights an excise enforcement drive in which Indian state?",
+    "options": ["Chhattisgarh", "Telangana", "Andhra Pradesh", "Punjab"],
+    "correctAnswer": "Chhattisgarh"
   },
   {
     "id": 17,
-    "question": "How many bodies were recovered following the mine blast in West Bengal according to the latest updates?",
-    "options": ["25", "35", "45", "50"],
-    "correctAnswer": "35"
+    "question": "Headline [7] reports on a tragic warehouse fire in which city?",
+    "options": ["Surat", "Hyderabad", "Visakhapatnam", "Vijayawada"],
+    "correctAnswer": "Surat"
   },
   {
     "id": 18,
-    "question": "Which specialized unit joined the final search operation after the West Bengal mine blast?",
-    "options": ["Army divers", "National Disaster Response Force", "Marine Commandos", "State Fire Services"],
-    "correctAnswer": "Army divers"
+    "question": "Headline [10] references a Lancet study discussing a drop in deaths for which disease in India?",
+    "options": ["Tuberculosis", "Malaria", "Cholera", "Dengue"],
+    "correctAnswer": "Tuberculosis"
   },
   {
     "id": 19,
-    "question": "The Bihar Youth Congress accused Tejashwi of betraying which specific groups over the delimitation stance?",
-    "options": ["Dalits and Adivasis", "OBCs and Minorities", "Farmers and Laborers", "Youth and Students"],
-    "correctAnswer": "Dalits and Adivasis"
+    "question": "What is the required schema property name for the correct answer in each question object?",
+    "options": ["correctAnswer", "rightOption", "answerKey", "solution"],
+    "correctAnswer": "correctAnswer"
   },
   {
     "id": 20,
-    "question": "Which neighboring country's Rangers reportedly declined to identify the deceased individual during meetings with the BSF?",
-    "options": ["Pakistan", "Bangladesh", "Myanmar", "China"],
-    "correctAnswer": "Pakistan"
+    "question": "Which negative constraint applies to the output formatting?",
+    "options": ["No code blocks, no markdown formatting, and no conversational text", "Must include markdown code blocks", "Must include friendly conversational openings", "Must include HTML tags"],
+    "correctAnswer": "No code blocks, no markdown formatting, and no conversational text"
   },
   {
     "id": 21,
-    "question": "What type of meeting was held by the Centre ahead of the commencement of Parliament's Winter Session?",
-    "options": ["All-party meeting", "Cabinet meeting", "Economic advisory meet", "Chief Ministers' conference"],
-    "correctAnswer": "All-party meeting"
+    "question": "In the context of Indian regional news prioritization, why are Telangana and Andhra Pradesh highlighted?",
+    "options": ["As the primary regional focus for current affairs specialization", "Because they are union territories", "Because they share a border with Ladakh", "Because of the Surat warehouse fire"],
+    "correctAnswer": "As the primary regional focus for current affairs specialization"
   },
   {
     "id": 22,
-    "question": "According to the BSF, what did the civilian cross-border intruder do first before the force retaliated?",
-    "options": ["Fired first", "Threw a grenade", "Attempted to flee", "Refused to surrender"],
-    "correctAnswer": "Fired first"
+    "question": "What percentage did TB deaths fall by in India according to the Lancet study mentioned in the text?",
+    "options": ["52%", "97%", "19%", "50%"],
+    "correctAnswer": "52%"
   },
   {
     "id": 23,
-    "question": "Which political party's leadership was challenged by the BJP to look within regarding crimes against women and tribal rights in Goa?",
-    "options": ["Congress", "AAP", "TMC", "Left Front"],
-    "correctAnswer": "Congress"
+    "question": "Who made statements regarding AI risks and called for responsible use as cited in headline [6]?",
+    "options": ["Mohan Bhagwat", "Sonam Wangchuk", "Engineer Rashid", "Dattatreya Hosabale"],
+    "correctAnswer": "Mohan Bhagwat"
   },
   {
     "id": 24,
-    "question": "What did PM Modi advise BJP leaders to actively communicate to counter opposition narratives?",
-    "options": ["Government achievements and initiatives", "Party election manifestos", "Internal organizational updates", "Historical party milestones"],
-    "correctAnswer": "Government achievements and initiatives"
+    "question": "Which RSS leader discussed the Bhagavad Gita offering a model for collective action in headline [9]?",
+    "options": ["Dattatreya Hosabale", "Mohan Bhagwat", "Sonam Wangchuk", "Engineer Rashid"],
+    "correctAnswer": "Dattatreya Hosabale"
   },
   {
     "id": 25,
-    "question": "Which legislative session is preceded by the government's all-party meetings mentioned in the national news context?",
-    "options": ["Winter Session", "Budget Session", "Monsoon Session", "Special Session"],
-    "correctAnswer": "Winter Session"
+    "question": "What specific geographic area forms the core subject of the expert quiz master's regional specialization in this prompt?",
+    "options": ["Telangana and Andhra Pradesh", "Jammu and Kashmir", "Chhattisgarh", "Gujarat"],
+    "correctAnswer": "Telangana and Andhra Pradesh"
   }
 ]

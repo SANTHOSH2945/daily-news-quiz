@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "id": 1,
+    "question": "Which Indian state is highlighted in the news regarding the mine blast where 35 bodies were recovered and Army divers joined the search?",
+    "options": ["Andhra Pradesh", "Telangana", "West Bengal", "Bihar"],
+    "correctAnswer": "West Bengal"
+  },
+  {
+    "id": 2,
+    "question": "During the all-party meet ahead of Parliament's Winter Session, the Congress sought a special debate on tribal unrest and what else?",
+    "options": ["SIR", "FCRA Bill", "GST reforms", "Land Acquisition"],
+    "correctAnswer": "SIR"
+  },
+  {
+    "id": 3,
+    "question": "The BJP questioned Rahul Gandhi over the Congress record on tribal rights and crimes against women in which state?",
+    "options": ["Goa", "Tamil Nadu", "Bihar", "West Bengal"],
+    "correctAnswer": "Goa"
+  },
+  {
+    "id": 4,
+    "question": "At the BJP national executive meet, Prime Minister Narendra Modi urged leaders to make service to the poor their defining identity alongside which other concept?",
+    "options": ["Capitalism", "Secularism", "Nationalism", "Federalism"],
+    "correctAnswer": "Nationalism"
+  },
+  {
+    "id": 5,
+    "question": "Which historical political slogan of the Congress was described as 'hollow' by Prime Minister Narendra Modi at the BJP executive meet?",
+    "options": ["Jai Jawan Jai Kisan", "Garibi Hatao", "Indira is India", "Swaraj is my birthright"],
+    "correctAnswer": "Garibi Hatao"
+  },
+  {
+    "id": 6,
+    "question": "Who stated that the FCRA Bill will not be tabled in the upcoming Parliament winter session?",
+    "options": ["JPC chief", "Home Minister", "Prime Minister", "Law Minister"],
+    "correctAnswer": "JPC chief"
+  },
+  {
+    "id": 7,
+    "question": "In Bihar, the Youth Congress labeled Tejashwi a 'traitor' for siding with the BJP on which issue?",
+    "options": ["Delimitation", "Reservation", "Taxation", "Education policy"],
+    "correctAnswer": "Delimitation"
+  },
+  {
+    "id": 8,
+    "question": "Which political figure announced plans to turn their outfit into a political party after Pongal, marking a new chapter in Tamil Nadu politics?",
+    "options": ["Annamalai", "Vijay", "Stalin", "Edappadi K. Palaniswami"],
+    "correctAnswer": "Annamalai"
+  },
+  {
+    "id": 9,
+    "question": "The BJP questioned actor-politician Vijay after an MP from which country, with alleged links to an Easter bombing mastermind, attended an event with the Chief Minister?",
+    "options": ["Sri Lanka", "Bangladesh", "Pakistan", "Maldives"],
+    "correctAnswer": "Sri Lanka"
+  },
+  {
+    "id": 10,
+    "question": "Which Indian security force challenged Pakistan’s account of events regarding a fatal border encounter near Ferozepur?",
+    "options": ["CRPF", "BSF", "ITBP", "SSB"],
+    "correctAnswer": "BSF"
+  },
+  {
+    "id": 11,
+    "question": "Near which location did the disputed fatal border encounter involving the BSF take place?",
+    "options": ["Ferozepur", "Amritsar", "Pathankot", "Gurdaspur"],
+    "correctAnswer": "Ferozepur"
+  },
+  {
+    "id": 12,
+    "question": "According to the BSF, what was the individual crossing into India from across the border carrying along with ammunition?",
+    "options": ["Drugs", "Fake currency", "Classified documents", "Communication devices"],
+    "correctAnswer": "Drugs"
+  },
+  {
+    "id": 13,
+    "question": "Who convened the all-party meeting ahead of Parliament's Winter Session?",
+    "options": ["The Centre", "The Election Commission", "The Supreme Court", "The President"],
+    "correctAnswer": "The Centre"
+  },
+  {
+    "id": 14,
+    "question": "Which political party's national executive meet featured PM Modi emphasizing service to the poor?",
+    "options": ["BJP", "Congress", "TDP", "DMK"],
+    "correctAnswer": "BJP"
+  },
+  {
+    "id": 15,
+    "question": "In the context of the recent political developments in Tamil Nadu, after which festival does Annamalai plan to convert his outfit into a party?",
+    "options": ["Pongal", "Diwali", "Ugadi", "Bonalu"],
+    "correctAnswer": "Pongal"
+  },
+  {
+    "id": 16,
+    "question": "What reason did the BSF give for their action during the border encounter near Ferozepur?",
+    "options": ["Self-defence", "Accidental firing", "Standard patrol drill", "Smuggling deterrence exercise"],
+    "correctAnswer": "Self-defence"
+  },
+  {
+    "id": 17,
+    "question": "How many bodies were recovered following the mine blast in West Bengal according to the latest updates?",
+    "options": ["25", "35", "45", "50"],
+    "correctAnswer": "35"
+  },
+  {
+    "id": 18,
+    "question": "Which specialized unit joined the final search operation after the West Bengal mine blast?",
+    "options": ["Army divers", "National Disaster Response Force", "Marine Commandos", "State Fire Services"],
+    "correctAnswer": "Army divers"
+  },
+  {
+    "id": 19,
+    "question": "The Bihar Youth Congress accused Tejashwi of betraying which specific groups over the delimitation stance?",
+    "options": ["Dalits and Adivasis", "OBCs and Minorities", "Farmers and Laborers", "Youth and Students"],
+    "correctAnswer": "Dalits and Adivasis"
+  },
+  {
+    "id": 20,
+    "question": "Which neighboring country's Rangers reportedly declined to identify the deceased individual during meetings with the BSF?",
+    "options": ["Pakistan", "Bangladesh", "Myanmar", "China"],
+    "correctAnswer": "Pakistan"
+  },
+  {
+    "id": 21,
+    "question": "What type of meeting was held by the Centre ahead of the commencement of Parliament's Winter Session?",
+    "options": ["All-party meeting", "Cabinet meeting", "Economic advisory meet", "Chief Ministers' conference"],
+    "correctAnswer": "All-party meeting"
+  },
+  {
+    "id": 22,
+    "question": "According to the BSF, what did the civilian cross-border intruder do first before the force retaliated?",
+    "options": ["Fired first", "Threw a grenade", "Attempted to flee", "Refused to surrender"],
+    "correctAnswer": "Fired first"
+  },
+  {
+    "id": 23,
+    "question": "Which political party's leadership was challenged by the BJP to look within regarding crimes against women and tribal rights in Goa?",
+    "options": ["Congress", "AAP", "TMC", "Left Front"],
+    "correctAnswer": "Congress"
+  },
+  {
+    "id": 24,
+    "question": "What did PM Modi advise BJP leaders to actively communicate to counter opposition narratives?",
+    "options": ["Government achievements and initiatives", "Party election manifestos", "Internal organizational updates", "Historical party milestones"],
+    "correctAnswer": "Government achievements and initiatives"
+  },
+  {
+    "id": 25,
+    "question": "Which legislative session is preceded by the government's all-party meetings mentioned in the national news context?",
+    "options": ["Winter Session", "Budget Session", "Monsoon Session", "Special Session"],
+    "correctAnswer": "Winter Session"
+  }
+]

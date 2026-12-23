@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "id": 1,
+    "question": "Which national government agency reported a 2.7-fold increase in serious adverse events linked to medical devices over a five-year period?",
+    "options": ["The Indian Parliament", "The Union Government / Health Ministry monitoring network", "The Supreme Court of India", "The NITI Aayog"],
+    "correctAnswer": "The Union Government / Health Ministry monitoring network"
+  },
+  {
+    "id": 2,
+    "question": "According to reports covering 2020 to 2025, how many serious adverse events linked to medical devices were recorded in the final year of the report?",
+    "options": ["808", "1,200", "2,176", "2,500"],
+    "correctAnswer": "2,176"
+  },
+  {
+    "id": 3,
+    "question": "Which political party claimed that the Enforcement Directorate (ED) raided the premises of Punjab Chief Minister Bhagwant Mann's in-laws in Mohali?",
+    "options": ["Congress", "AAP", "BJP", "SAD"],
+    "correctAnswer": "AAP"
+  },
+  {
+    "id": 4,
+    "question": "In which city were the premises of Punjab Chief Minister Bhagwant Mann's in-laws raided by the Enforcement Directorate, according to AAP?",
+    "options": ["Chandigarh", "Amritsar", "Mohali", "Ludhiana"],
+    "correctAnswer": "Mohali"
+  },
+  {
+    "id": 5,
+    "question": "Which judicial body referred the dispute between Mahua Moitra and Yusuf Pathan to mediation while urging 'complete restraint'?",
+    "options": ["Supreme Court of India", "Delhi High Court", "Calcutta High Court", "Patna High Court"],
+    "correctAnswer": "Delhi High Court"
+  },
+  {
+    "id": 6,
+    "question": "Which leader apologized over 'double-meaning' remarks regarding a car and slammed TVK's 'vulgar warriors'?",
+    "options": ["Udhayanidhi Stalin", "M.K. Stalin", "Thalapathy Vijay", "Annamalai"],
+    "correctAnswer": "Udhayanidhi Stalin"
+  },
+  {
+    "id": 7,
+    "question": "Union Minister Amit Shah headed to Ayodhya for Ram Lalla darshan and the inauguration of which memorial?",
+    "options": ["Hutatma Smarak", "Veer Smarak", "Sardar Smarak", "Shaheed Smarak"],
+    "correctAnswer": "Hutatma Smarak"
+  },
+  {
+    "id": 8,
+    "question": "Who stated that discussions regarding the SP-Congress tie-up for Uttar Pradesh polls were still underway?",
+    "options": ["Akhilesh Yadav", "Ram Gopal Yadav", "Rahul Gandhi", "Priyanka Gandhi Vadra"],
+    "correctAnswer": "Ram Gopal Yadav"
+  },
+  {
+    "id": 9,
+    "question": "According to Ram Gopal Yadav, when is the Indian Parliament scheduled to debate tribal rights?",
+    "options": ["December 15 and 16", "December 20 and 21", "December 28 and 29", "January 5 and 6"],
+    "correctAnswer": "December 28 and 29"
+  },
+  {
+    "id": 10,
+    "question": "Which Jharkhand minister's remarks were condemned as undemocratic by Samajwadi Party leader Ram Gopal Yadav?",
+    "options": ["Hemant Soren", "Irfan Ansari", "Champai Soren", "Babulal Marandi"],
+    "correctAnswer": "Irfan Ansari"
+  },
+  {
+    "id": 11,
+    "question": "Which international countries backed a pact that turned an interfaith parley into a strategic agenda involving India?",
+    "options": ["UAE and Qatar", "Saudi Arabia and India", "Oman and Kuwait", "Iran and Iraq"],
+    "correctAnswer": "Saudi Arabia and India"
+  },
+  {
+    "id": 12,
+    "question": "After how many years did the CBI bring back a fugitive from the Philippines in connection with a Rs 239-crore NAFED scam?",
+    "options": ["10 years", "12 years", "15 years", "16 years"],
+    "correctAnswer": "16 years"
+  },
+  {
+    "id": 13,
+    "question": "What is the name of the fugitive brought back by the CBI from the Philippines to India to face trial in the NAFED fraud case?",
+    "options": ["Rishi Levi", "Rohan Sharma", "Rajesh Kumar", "Vikram Singh"],
+    "correctAnswer": "Rishi Levi"
+  },
+  {
+    "id": 14,
+    "question": "In which country was the fugitive involved in the Rs 239-crore NAFED scam located before being extradited to India?",
+    "options": ["Malaysia", "Singapore", "Philippines", "Thailand"],
+    "correctAnswer": "Philippines"
+  },
+  {
+    "id": 15,
+    "question": "In which Indian city were flight operations severely hit due to dense fog, prompting airlines to issue travel advisories?",
+    "options": ["Mumbai", "Kolkata", "Delhi", "Bengaluru"],
+    "correctAnswer": "Delhi"
+  },
+  {
+    "id": 16,
+    "question": "Which regional political party chief in Bihar slammed Congress over UP alliance talks with SP, stating 'Your votes, our rule won’t work'?",
+    "options": ["Lalu Prasad Yadav", "Tejashwi Yadav", "Bihar RJD chief", "Nitish Kumar"],
+    "correctAnswer": "Bihar RJD chief"
+  },
+  {
+    "id": 17,
+    "question": "The NAFED fraud case in which Rishi Levi was charged dates back originally to which year?",
+    "options": ["2005", "2009", "2012", "2015"],
+    "correctAnswer": "2009"
+  },
+  {
+    "id": 18,
+    "question": "Akhilesh Yadav met with which Congress leaders to discuss alliance possibilities in Uttar Pradesh?",
+    "options": ["Mallikarjun Kharge and Sonia Gandhi", "Priyanka Gandhi Vadra and KC Venugopal", "Rahul Gandhi and Priyanka Gandhi", "Manmohan Singh and P. Chidambaram"],
+    "correctAnswer": "Priyanka Gandhi Vadra and KC Venugopal"
+  },
+  {
+    "id": 19,
+    "question": "What was the total estimated scam amount in the NAFED merchanting trade fraud case involving the extradited fugitive?",
+    "options": ["Rs 100 crore", "Rs 150 crore", "Rs 239 crore", "Rs 500 crore"],
+    "correctAnswer": "Rs 239 crore"
+  },
+  {
+    "id": 20,
+    "question": "Which Indian national investigative agency executed the extradition and bringing back of the fugitive from the Philippines?",
+    "options": ["ED", "CBI", "NIA", "IB"],
+    "correctAnswer": "CBI"
+  },
+  {
+    "id": 21,
+    "question": "In which city was the fugitive brought from the Philippines medically examined upon arrival in India before being produced in court?",
+    "options": ["Mumbai", "New Delhi", "Chennai", "Kolkata"],
+    "correctAnswer": "New Delhi"
+  },
+  {
+    "id": 22,
+    "question": "According to the reports on medical devices, the number of reported serious adverse events in the year 2020 was:",
+    "options": ["500", "808", "1,100", "1,540"],
+    "correctAnswer": "808"
+  },
+  {
+    "id": 23,
+    "question": "Which political figure's jibe at CM Vijay regarding an MLA's SUV triggered backlash and subsequent apologies?",
+    "options": ["Stalin", "Udhayanidhi Stalin", "Annamalai", "Seeman"],
+    "correctAnswer": "Udhayanidhi Stalin"
+  },
+  {
+    "id": 24,
+    "question": "Which state's assembly elections are being discussed in context with the SP-Congress seat-sharing talks mentioned by Ram Gopal Yadav?",
+    "options": ["Bihar", "Punjab", "Uttar Pradesh", "Tamil Nadu"],
+    "correctAnswer": "Uttar Pradesh"
+  },
+  {
+    "id": 25,
+    "question": "What primary factor did the government cite as a possible reason for the rise in reported serious adverse events related to medical devices?",
+    "options": ["Decrease in manufacturing quality", "Wider monitoring network and increased awareness", "Import of banned foreign devices", "Removal of safety regulations"],
+    "correctAnswer": "Wider monitoring network and increased awareness"
+  }
+]

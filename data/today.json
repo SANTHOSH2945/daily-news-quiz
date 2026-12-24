@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "id": 1,
+    "question": "Which Indian ministry initiated public consultations for framing AI regulations with a deadline of January 31?",
+    "options": ["Ministry of Home Affairs", "MeitY", "Ministry of Finance", "Ministry of Science and Technology"],
+    "correctAnswer": "MeitY"
+  },
+  {
+    "id": 2,
+    "question": "The Union Cabinet approved amendments to which act to pave the way for bullet train operations and high-speed rail corridors in India?",
+    "options": ["Land Acquisition Act", "National Highways Act", "Railways Act", "Motor Vehicles Act"],
+    "correctAnswer": "Railways Act"
+  },
+  {
+    "id": 3,
+    "question": "Which high-speed rail corridor in India is expected to begin its services in late 2027 following safety certifications?",
+    "options": ["Delhi-Varanasi", "Mumbai-Ahmedabad", "Chennai-Mysuru", "Hyderabad-Bengaluru"],
+    "correctAnswer": "Mumbai-Ahmedabad"
+  },
+  {
+    "id": 4,
+    "question": "An earthquake of magnitude 4.8 recently hit Kangra, which is located in which Indian state?",
+    "options": ["Uttarakhand", "Himachal Pradesh", "Jammu and Kashmir", "Sikkim"],
+    "correctAnswer": "Himachal Pradesh"
+  },
+  {
+    "id": 5,
+    "question": "The Srinagar-Leh Road was recently shut down due to heavy snowfall, prompting the IAF to airlift stranded people in which Union Territory?",
+    "options": ["Jammu and Kashmir", "Ladakh", "Chandigarh", "Delhi"],
+    "correctAnswer": "Ladakh"
+  },
+  {
+    "id": 6,
+    "question": "What is the deadline set by the Indian government for receiving public comments on the newly initiated AI regulations consultation paper?",
+    "options": ["January 31", "February 28", "March 15", "December 31"],
+    "correctAnswer": "January 31"
+  },
+  {
+    "id": 7,
+    "question": "Who asked government ministers to list 10 key reforms and achievements of their respective ministries?",
+    "options": ["The President", "The Prime Minister", "The Vice President", "The Cabinet Secretary"],
+    "correctAnswer": "The Prime Minister"
+  },
+  {
+    "id": 8,
+    "question": "Which traditional Indian calendar system is set to receive a technological upgrade for improved accuracy and more language options?",
+    "options": ["National Panchang", "Vikram Samvat", "Saka Calendar", "Tamil Calendar"],
+    "correctAnswer": "National Panchang"
+  },
+  {
+    "id": 9,
+    "question": "The Lakshadweep administration recently countered blockade claims made by which prominent Indian political leader?",
+    "options": ["Rahul Gandhi", "Priyanka Gandhi", "Mallikarjun Kharge", "Sonia Gandhi"],
+    "correctAnswer": "Priyanka Gandhi"
+  },
+  {
+    "id": 10,
+    "question": "Which designated spokesperson denied reports regarding Sheikh Hasina's planned return to Bangladesh?",
+    "options": ["Syed Mozammel Ali", "Abu Obaidha Arin", "Tarique Rahman", "Mirza Fakhrul"],
+    "correctAnswer": "Syed Mozammel Ali"
+  },
+  {
+    "id": 11,
+    "question": "According to Awami League claims, through which border crossing was a possible entry into Bangladesh discussed?",
+    "options": ["Agartala-Akhaura", "Benapole-Petrapole", "Dawki", "Hilli"],
+    "correctAnswer": "Benapole-Petrapole"
+  },
+  {
+    "id": 12,
+    "question": "Which authority is empowered by the recent Railways Act amendments to certify high-speed trains and tracks beyond current limits?",
+    "options": ["Chairman Railway Board", "Commissioner of Railway Safety", "Director General of RDSO", "Minister of Railways"],
+    "correctAnswer": "Commissioner of Railway Safety"
+  },
+  {
+    "id": 13,
+    "question": "The recent amendments to the Railways Act aim to encourage private participation through partnerships and what method around railway stations?",
+    "options": ["Land pooling", "Mandatory leasing", "Tax exemption", "Public auction"],
+    "correctAnswer": "Land pooling"
+  },
+  {
+    "id": 14,
+    "question": "How many questions are addressed in the AI regulation consultation paper launched by the Indian government?",
+    "options": ["10", "15", "20", "26"],
+    "correctAnswer": "26"
+  },
+  {
+    "id": 15,
+    "question": "Which Indian Air Force wing undertook operations to airlift over 200 stranded people in Ladakh after road closures?",
+    "options": ["IAF Transport Command", "IAF", "Western Air Command", "Training Command"],
+    "correctAnswer": "IAF"
+  },
+  {
+    "id": 16,
+    "question": "Kangra, which recently experienced a 4.8 magnitude earthquake, is famously situated in the foothills of which mountain range?",
+    "options": ["Vindhyas", "Satpura", "Himalayas", "Aravalli"],
+    "correctAnswer": "Himalayas"
+  },
+  {
+    "id": 17,
+    "question": "Who discussed how India's cooperatives are becoming future-ready in recent discussions?",
+    "options": ["Sanjeev Singh", "Amit Shah", "Piyush Goyal", "Narendra Modi"],
+    "correctAnswer": "Sanjeev Singh"
+  },
+  {
+    "id": 18,
+    "question": "What kind of upgrade is planned for the National Panchang to enhance its utility?",
+    "options": ["Financial upgrade", "Tech upgrade", "Structural overhaul", "Legislative upgrade"],
+    "correctAnswer": "Tech upgrade"
+  },
+  {
+    "id": 19,
+    "question": "Bangladesh has urged India to block land-border entries citing which primary concern?",
+    "options": ["Economic instability", "Security risks", "Trade deficits", "Health hazards"],
+    "correctAnswer": "Security risks"
+  },
+  {
+    "id": 20,
+    "question": "What is the expected timeline for the start of Mumbai-Ahmedabad bullet train services?",
+    "options": ["Late 2026", "Late 2027", "Early 2028", "Mid 2029"],
+    "correctAnswer": "Late 2027"
+  },
+  {
+    "id": 21,
+    "question": "The consultation paper on AI regulations seeks to identify harms, laws, gaps, and proposed responses by engaging with whom?",
+    "options": ["Foreign entities only", "Stakeholders and the public", "Judiciary members exclusively", "Defense personnel"],
+    "correctAnswer": "Stakeholders and the public"
+  },
+  {
+    "id": 22,
+    "question": "Which country's political developments involving Sheikh Hasina have seen discussions regarding border crossings via India?",
+    "options": ["Pakistan", "Bangladesh", "Nepal", "Sri Lanka"],
+    "correctAnswer": "Bangladesh"
+  },
+  {
+    "id": 23,
+    "question": "What specific administrative region's administration countered allegations regarding visitor blockades by Priyanka Gandhi?",
+    "options": ["Andaman and Nicobar", "Lakshadweep", "Puducherry", "Dadra and Nagar Haveli"],
+    "correctAnswer": "Lakshadweep"
+  },
+  {
+    "id": 24,
+    "question": "Which city was mentioned as a departure or transit point for potential flight tickets to Dhaka in late December?",
+    "options": ["New Delhi", "Kolkata", "Mumbai", "Guwahati"],
+    "correctAnswer": "Kolkata"
+  },
+  {
+    "id": 25,
+    "question": "What directive was given by the Prime Minister to ministry heads regarding their department's performance?",
+    "options": ["Merge smaller departments", "List 10 key reforms and achievements", "Reduce staff strength by 10%", "Draft a new constitution"],
+    "correctAnswer": "List 10 key reforms and achievements"
+  }
+]

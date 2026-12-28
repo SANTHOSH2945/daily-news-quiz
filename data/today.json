@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "id": 1,
+    "question": "Which political party raised objections regarding a High Court judge's remarks on quotas based on the recent news headlines?",
+    "options": ["BJP", "Congress", "CPI(M)", "TRS"],
+    "correctAnswer": "Congress"
+  },
+  {
+    "id": 2,
+    "question": "According to PM Modi's statements in recent highlights, a decadal high was cited in which sector's growth rate among 2026 successes?",
+    "options": ["IT sector", "Agricultural sector", "Manufacturing sector", "Telecommunications"],
+    "correctAnswer": "Agricultural sector"
+  },
+  {
+    "id": 3,
+    "question": "Prime Minister Narendra Modi recently urged officials to pick and complete how many high-impact infrastructure projects on time?",
+    "options": ["3", "5", "10", "12"],
+    "correctAnswer": "5"
+  },
+  {
+    "id": 4,
+    "question": "Ahead of which parliamentary session did the BJP plan to take on the Congress riding a wave of success?",
+    "options": ["Budget Session", "Monsoon Session", "Winter Session", "Special Session"],
+    "correctAnswer": "Winter Session"
+  },
+  {
+    "id": 5,
+    "question": "In the context of the Uttar Pradesh polls mentioned in the news, how many seats was the Congress reportedly pushing for?",
+    "options": ["Over 50", "Over 60", "Over 70", "Over 90"],
+    "correctAnswer": "Over 70"
+  },
+  {
+    "id": 6,
+    "question": "In the context of Uttar Pradesh polls, how many seats was the Samajwadi Party (SP) offering to the Congress according to the reports?",
+    "options": ["50", "60", "70", "80"],
+    "correctAnswer": "60"
+  },
+  {
+    "id": 7,
+    "question": "Which medical body stated it will back the prescribing of generics only if the government guarantees the quality of every batch?",
+    "options": ["AIIMS", "IMA", "ICMR", "NAMS"],
+    "correctAnswer": "IMA"
+  },
+  {
+    "id": 8,
+    "question": "New Delhi kept open the option to ask which prominent political figure to drop a Bangladesh travel plan?",
+    "options": ["Khaleda Zia", "Sheikh Hasina", "Muhammad Yunus", "Tarique Rahman"],
+    "correctAnswer": "Sheikh Hasina"
+  },
+  {
+    "id": 9,
+    "question": "The arson trail regarding the Kochi synagogue incident recently led investigators to which country?",
+    "options": ["Iraq", "Iran", "Syria", "Afghanistan"],
+    "correctAnswer": "Iran"
+  },
+  {
+    "id": 10,
+    "question": "Which apex judicial body recently warned states of contempt for failing in the war on human trafficking?",
+    "options": ["Supreme Court", "Delhi High Court", "National Human Rights Commission", "Law Commission of India"],
+    "correctAnswer": "Supreme Court"
+  },
+  {
+    "id": 11,
+    "question": "Which specific pollutant measurement showed that more Indian cities have cut levels while fewer meet the required norms?",
+    "options": ["PM2.5", "PM10", "CO2", "NO2"],
+    "correctAnswer": "PM10"
+  },
+  {
+    "id": 12,
+    "question": "In which Indian city is the historical synagogue located where an arson trail investigation led to foreign links?",
+    "options": ["Chennai", "Kochi", "Mumbai", "Kolkata"],
+    "correctAnswer": "Kochi"
+  },
+  {
+    "id": 13,
+    "question": "What key initiative did PM Modi emphasize to be picked and completed on time to drive regional and national growth?",
+    "options": ["High-impact infrastructure projects", "Smart city housing blocks", "Rural electrification drives", "National highway toll automation"],
+    "correctAnswer": "High-impact infrastructure projects"
+  },
+  {
+    "id": 14,
+    "question": "The Indian Medical Association (IMA) raised concerns regarding the prescription of which type of medicines?",
+    "options": ["Ayurvedic medicines", "Generic medicines", "Homeopathic remedies", "Biologics"],
+    "correctAnswer": "Generic medicines"
+  },
+  {
+    "id": 15,
+    "question": "The Supreme Court's warning regarding contempt notices to states is related to which major criminal issue?",
+    "options": ["Cybercrime", "Human trafficking", "Drug peddling", "Illegal wildlife trade"],
+    "correctAnswer": "Human trafficking"
+  },
+  {
+    "id": 16,
+    "question": "Which political alliance or party dynamics in Uttar Pradesh involved negotiations between Congress and the Samajwadi Party?",
+    "options": ["UP assembly polls", "UP municipal elections", "UP legislative council elections", "UP cooperative polls"],
+    "correctAnswer": "UP assembly polls"
+  },
+  {
+    "id": 17,
+    "question": "India's diplomatic stance regarding Sheikh Hasina's travel plans involves potential requests concerning travel to which nation?",
+    "options": ["Pakistan", "Bangladesh", "Myanmar", "Sri Lanka"],
+    "correctAnswer": "Bangladesh"
+  },
+  {
+    "id": 18,
+    "question": "The agricultural growth milestone cited by PM Modi as a 2026 success reached which notable milestone?",
+    "options": ["Decadal low", "Decadal high", "All-time record low", "Century high"],
+    "correctAnswer": "Decadal high"
+  },
+  {
+    "id": 19,
+    "question": "The controversy over a High Court judge's quota remark drew strong objections from which political organization?",
+    "options": ["BJP", "Congress", "TMC", "DMK"],
+    "correctAnswer": "Congress"
+  },
+  {
+    "id": 20,
+    "question": "Air quality tracking reports highlighted trends regarding which particulate matter standard across various Indian cities?",
+    "options": ["PM10", "Sulfur Dioxide", "Lead particles", "Carbon Monoxide"],
+    "correctAnswer": "PM10"
+  },
+  {
+    "id": 21,
+    "question": "What is the primary demand of the IMA before endorsing the mandatory prescription of generic drugs?",
+    "options": ["Cheaper retail pricing", "Government guarantee of quality for every batch", "Import tax exemptions", "Higher profit margins for pharmacists"],
+    "correctAnswer": "Government guarantee of quality for every batch"
+  },
+  {
+    "id": 22,
+    "question": "Which country was found to be linked in the investigation of the Kochi synagogue arson case?",
+    "options": ["Iran", "Israel", "UAE", "Turkey"],
+    "correctAnswer": "Iran"
+  },
+  {
+    "id": 23,
+    "question": "In preparation for the Winter Session of Parliament, which party expressed strong confidence following recent electoral successes?",
+    "options": ["Congress", "BJP", "AAP", "Left Front"],
+    "correctAnswer": "BJP"
+  },
+  {
+    "id": 24,
+    "question": "How many seats difference existed between Congress's demand (over 70) and Samajwadi Party's offer (60) during UP poll discussions?",
+    "options": ["At least 10 seats", "5 seats", "15 seats", "20 seats"],
+    "correctAnswer": "At least 10 seats"
+  },
+  {
+    "id": 25,
+    "question": "The Supreme Court issued stern warnings to state governments for their sluggish performance in combating what illicit activity?",
+    "options": ["Human trafficking", "Money laundering", "Illegal mining", "Cyber fraud"],
+    "correctAnswer": "Human trafficking"
+  }
+]
